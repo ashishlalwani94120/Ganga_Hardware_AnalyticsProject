@@ -1,0 +1,1001 @@
+Order_Date,Order_ID,Customer_ID,Customer_Type,Region,Product_Category,Quantity_Ordered,Unit_Price,Order_Value,Delivery_Status,Delivery_Days,Return_Flag,Return_Reason,Salesperson_ID,Payment_Method,Payment_Status
+09/14/2025,ORD24591,CUST2994,Wholesaler,Lucknow,Bearing,5,2469,12345,In Transit,9,Yes,Wrong Item,SP12,Credit,Pending
+01/07/2025,ORD80261,CUST5550,Wholesaler,Bangalore,Clutch Plate,5,3077,15385,In Transit,6,No,,SP3,Cash,Pending
+02/17/2025,ORD15113,CUST5390,Contractor,Bangalore,Gear,11,1363,14993,Delivered,12,Yes,Wrong Item,SP23,Cash,Pending
+04/10/2025,ORD51770,CUST8258,Wholesaler,Chennai,Bearing,15,3317,49755,In Transit,15,Yes,Other,SP19,Cash,Overdue
+12/25/2025,ORD97150,CUST6888,Wholesaler,Bangalore,Seal Kit,3,3226,9678,Cancelled,9,Yes,Defective,SP9,Cash,Paid
+01/13/2025,ORD49334,CUST2676,Contractor,Indore,Clutch Plate,11,1217,13387,Delivered,10,No,,SP49,Credit,Overdue
+02/18/2025,ORD95955,CUST5303,Wholesaler,Indore,Filter,11,2839,31229,Cancelled,5,Yes,,SP3,Credit,Paid
+11/25/2025,ORD76838,CUST4658,Contractor,Delhi,Belt,11,1305,14355,Cancelled,15,Yes,Wrong Item,SP30,Cash,Overdue
+03/16/2025,ORD22759,CUST4635,Wholesaler,Bangalore,Hydraulic Pipe,6,3683,22098,Cancelled,10,Yes,Late Delivery,SP22,Bank Transfer,Pending
+09/10/2025,ORD58769,CUST6014,Retailer,Delhi,Seal Kit,22,491,10802,Delivered,14,No,,SP39,UPI,Overdue
+11/23/2025,ORD16401,CUST5883,Wholesaler,Lucknow,Bearing,11,3244,35684,Cancelled,1,No,,SP5,Cash,Pending
+06/19/2025,ORD65099,CUST8531,Wholesaler,Kanpur,Hose,10,3548,35480,Delayed,6,No,,SP3,Cash,Pending
+06/12/2025,ORD28861,CUST8277,Contractor,Jaipur,Gear,11,1456,16016,Delivered,5,Yes,Wrong Item,SP23,Credit,Overdue
+01/11/2025,ORD77112,CUST5593,Wholesaler,Kanpur,Filter,14,2816,39424,In Transit,11,No,,SP19,Bank Transfer,Pending
+08/24/2025,ORD75391,CUST3954,Retailer,Lucknow,Bolt,39,588,22932,In Transit,4,Yes,Late Delivery,SP12,Credit,Pending
+09/20/2025,ORD10624,CUST1522,Wholesaler,Indore,Gear,10,3452,34520,In Transit,5,Yes,Late Delivery,SP22,Credit,Pending
+11/04/2025,ORD24157,CUST6367,Wholesaler,Lucknow,Clutch Plate,10,2577,25770,Delivered,7,Yes,Other,SP37,UPI,Paid
+03/25/2025,ORD46379,CUST3695,Contractor,Lucknow,Filter,5,1089,5445,In Transit,4,Yes,,SP22,Bank Transfer,Pending
+04/03/2025,ORD39129,CUST2352,Wholesaler,Lucknow,Seal Kit,15,2285,34275,Cancelled,4,Yes,Late Delivery,SP2,Credit,Overdue
+08/11/2025,ORD61420,CUST4011,Retailer,Pune,Filter,15,401,6015,Cancelled,5,Yes,,SP9,Credit,Paid
+06/04/2025,ORD21404,CUST7672,Contractor,Bangalore,Seal Kit,9,844,7596,Delayed,11,Yes,,SP12,UPI,Pending
+11/06/2025,ORD37514,CUST8779,Retailer,Delhi,Belt,19,429,8151,Delayed,13,Yes,Wrong Item,SP8,Credit,Overdue
+03/22/2025,ORD75550,CUST1739,Contractor,Indore,Seal Kit,15,615,9225,In Transit,3,Yes,Other,SP7,Cash,Paid
+10/23/2025,ORD41373,CUST4989,Wholesaler,Kanpur,Clutch Plate,12,2462,29544,Cancelled,10,No,,SP6,Cash,Paid
+01/30/2025,ORD94689,CUST1355,Wholesaler,Chennai,Clutch Plate,9,2203,19827,Cancelled,3,Yes,Late Delivery,SP25,Bank Transfer,Overdue
+09/10/2025,ORD18387,CUST9423,Wholesaler,Lucknow,Clutch Plate,12,2633,31596,Delivered,12,No,,SP38,Credit,Paid
+01/01/2025,ORD47441,CUST6638,Retailer,Kanpur,Bearing,19,384,7296,Cancelled,11,No,,SP30,Cash,Pending
+06/19/2025,ORD59393,CUST5745,Contractor,Bangalore,Hydraulic Pipe,11,1509,16599,Delivered,13,Yes,,SP19,Bank Transfer,Paid
+12/13/2025,ORD90514,CUST2710,Wholesaler,Pune,Filter,10,2876,28760,Cancelled,12,No,,SP22,Cash,Pending
+04/01/2025,ORD96354,CUST8715,Retailer,Jaipur,Gear,13,327,4251,In Transit,9,Yes,Late Delivery,SP31,Cash,Pending
+12/06/2025,ORD19722,CUST1980,Wholesaler,Chennai,Bearing,6,2141,12846,Delivered,7,No,,SP41,UPI,Paid
+07/17/2025,ORD92470,CUST8828,Retailer,Jaipur,Hose,26,551,14326,In Transit,3,Yes,Other,SP8,Bank Transfer,Overdue
+03/21/2025,ORD19386,CUST3261,Retailer,Jaipur,Seal Kit,23,962,22126,Delayed,7,Yes,Other,SP6,Cash,Pending
+03/19/2025,ORD89465,CUST6104,Contractor,Kanpur,Bolt,5,659,3295,In Transit,8,No,,SP50,Credit,Overdue
+10/03/2025,ORD84003,CUST3433,Retailer,Kanpur,Gear,18,446,8028,Delayed,7,No,,SP39,UPI,Pending
+11/10/2025,ORD37353,CUST3077,Wholesaler,Bangalore,Seal Kit,14,2528,35392,Delivered,8,Yes,Other,SP27,Bank Transfer,Overdue
+02/06/2025,ORD54672,CUST4445,Wholesaler,Chennai,Bolt,4,2201,8804,Delayed,11,Yes,Other,SP23,Credit,Overdue
+08/08/2025,ORD61500,CUST5797,Wholesaler,Chennai,Belt,10,3773,37730,In Transit,14,No,,SP5,Credit,Pending
+04/04/2025,ORD46654,CUST6176,Wholesaler,Lucknow,Hose,15,3862,57930,In Transit,8,No,,SP44,UPI,Pending
+07/17/2025,ORD90425,CUST8688,Wholesaler,Jaipur,Hydraulic Pipe,11,2903,31933,Delayed,10,No,,SP11,Credit,Pending
+10/23/2025,ORD47745,CUST7022,Contractor,Pune,Bolt,13,1433,18629,In Transit,6,Yes,Other,SP38,Credit,Overdue
+08/03/2025,ORD52859,CUST7276,Retailer,Lucknow,Gear,14,1138,15932,Delivered,14,No,,SP50,Credit,Pending
+08/02/2025,ORD74512,CUST3938,Retailer,Kanpur,Clutch Plate,6,928,5568,Cancelled,10,Yes,Late Delivery,SP44,Bank Transfer,Paid
+02/07/2025,ORD27169,CUST2806,Wholesaler,Indore,Belt,15,3345,50175,Delayed,15,Yes,Wrong Item,SP10,Credit,Pending
+09/10/2025,ORD70485,CUST1102,Contractor,Indore,Clutch Plate,19,1761,33459,Cancelled,14,Yes,Late Delivery,SP8,Bank Transfer,Overdue
+12/02/2025,ORD16807,CUST8519,Retailer,Delhi,Hose,19,965,18335,In Transit,2,No,,SP29,Credit,Paid
+04/09/2025,ORD68288,CUST3556,Wholesaler,Delhi,Hydraulic Pipe,8,2131,17048,Cancelled,8,No,,SP50,UPI,Paid
+07/22/2025,ORD35838,CUST7668,Retailer,Kanpur,Bearing,38,736,27968,In Transit,1,Yes,Defective,SP9,Credit,Paid
+01/26/2025,ORD98590,CUST9486,Retailer,Indore,Seal Kit,22,429,9438,Cancelled,14,No,,SP50,Credit,Paid
+04/19/2025,ORD65425,CUST8395,Wholesaler,Jaipur,Bolt,15,3043,45645,In Transit,12,No,,SP32,Cash,Overdue
+04/16/2025,ORD59963,CUST1142,Retailer,Lucknow,Hydraulic Pipe,23,745,17135,In Transit,1,No,,SP27,Bank Transfer,Overdue
+01/27/2025,ORD24906,CUST4076,Retailer,Chennai,Hydraulic Pipe,28,1081,30268,Delivered,15,Yes,Late Delivery,SP4,Cash,Paid
+02/25/2025,ORD53489,CUST5780,Wholesaler,Jaipur,Gear,10,2706,27060,Delivered,9,Yes,Wrong Item,SP34,Cash,Pending
+05/11/2025,ORD93631,CUST2116,Contractor,Delhi,Hydraulic Pipe,5,1156,5780,In Transit,2,No,,SP26,UPI,Overdue
+06/24/2025,ORD19941,CUST4499,Contractor,Lucknow,Hose,20,811,16220,Delayed,9,Yes,Other,SP20,UPI,Pending
+06/30/2025,ORD76281,CUST1818,Retailer,Kanpur,Bolt,5,405,2025,Cancelled,9,No,,SP25,Bank Transfer,Pending
+02/26/2025,ORD73839,CUST8385,Retailer,Indore,Bolt,10,922,9220,Delivered,3,No,,SP43,Cash,Pending
+11/07/2025,ORD79090,CUST4345,Wholesaler,Bangalore,Gear,9,2191,19719,Delivered,6,No,,SP28,UPI,Paid
+02/13/2025,ORD84547,CUST8700,Retailer,Jaipur,Filter,27,893,24111,In Transit,11,Yes,Wrong Item,SP27,Cash,Pending
+01/22/2025,ORD52054,CUST1460,Retailer,Lucknow,Seal Kit,18,683,12294,In Transit,5,No,,SP42,Cash,Overdue
+06/28/2025,ORD65310,CUST6360,Wholesaler,Bangalore,Bearing,11,2756,30316,In Transit,6,Yes,Wrong Item,SP38,Credit,Pending
+03/23/2025,ORD60842,CUST7556,Retailer,Chennai,Gear,34,1095,37230,Cancelled,6,Yes,Defective,SP44,Bank Transfer,Overdue
+05/18/2025,ORD65747,CUST8008,Contractor,Bangalore,Hose,4,1014,4056,Delivered,3,No,,SP14,Credit,Pending
+04/02/2025,ORD72782,CUST7295,Retailer,Jaipur,Seal Kit,19,561,10659,Delayed,2,No,,SP48,Cash,Paid
+06/13/2025,ORD26486,CUST9484,Wholesaler,Lucknow,Hydraulic Pipe,9,2218,19962,In Transit,1,No,,SP13,Cash,Overdue
+10/16/2025,ORD71853,CUST3049,Contractor,Delhi,Filter,11,1737,19107,In Transit,8,No,,SP31,UPI,Overdue
+03/01/2025,ORD25842,CUST9212,Wholesaler,Indore,Bearing,8,2262,18096,Cancelled,11,No,,SP13,Cash,Overdue
+02/01/2025,ORD11129,CUST8251,Wholesaler,Pune,Bearing,4,2098,8392,In Transit,12,No,,SP10,Credit,Pending
+12/12/2025,ORD48045,CUST9009,Wholesaler,Kanpur,Bolt,8,3513,28104,Cancelled,14,No,,SP31,Cash,Overdue
+12/31/2025,ORD65993,CUST2971,Wholesaler,Bangalore,Gear,9,2747,24723,Cancelled,6,No,,SP26,UPI,Pending
+06/01/2025,ORD15333,CUST7187,Contractor,Kanpur,Hose,13,1144,14872,Delivered,1,No,,SP10,Credit,Pending
+03/12/2025,ORD98403,CUST7223,Retailer,Lucknow,Hose,34,939,31926,In Transit,12,Yes,Wrong Item,SP6,Cash,Pending
+05/05/2025,ORD91758,CUST1217,Wholesaler,Bangalore,Bolt,8,3419,27352,Delayed,8,Yes,Other,SP4,Cash,Pending
+09/10/2025,ORD93956,CUST2872,Contractor,Pune,Clutch Plate,5,796,3980,Delivered,2,No,,SP46,Credit,Pending
+01/05/2025,ORD14027,CUST9256,Contractor,Delhi,Bearing,16,1314,21024,In Transit,11,No,,SP30,Bank Transfer,Overdue
+08/22/2025,ORD82916,CUST4330,Contractor,Kanpur,Clutch Plate,13,1639,21307,In Transit,6,No,,SP6,Credit,Paid
+05/26/2025,ORD84770,CUST7601,Wholesaler,Bangalore,Gear,7,2787,19509,In Transit,15,No,,SP41,UPI,Pending
+12/14/2025,ORD41465,CUST3552,Retailer,Delhi,Hose,10,806,8060,In Transit,14,No,,SP28,Bank Transfer,Paid
+09/23/2025,ORD28610,CUST6085,Contractor,Jaipur,Seal Kit,14,1140,15960,In Transit,12,No,,SP43,Credit,Pending
+01/02/2025,ORD15163,CUST1563,Contractor,Chennai,Bolt,21,1401,29421,Delivered,2,No,,SP43,UPI,Paid
+06/13/2025,ORD21274,CUST1394,Wholesaler,Lucknow,Hydraulic Pipe,6,3687,22122,In Transit,8,Yes,Other,SP42,Credit,Overdue
+01/30/2025,ORD94536,CUST4246,Wholesaler,Kanpur,Clutch Plate,9,3730,33570,In Transit,7,Yes,Defective,SP6,Cash,Paid
+01/20/2025,ORD87245,CUST1858,Retailer,Kanpur,Gear,40,754,30160,Delivered,12,Yes,Late Delivery,SP35,Cash,Paid
+09/27/2025,ORD94370,CUST4778,Contractor,Lucknow,Hydraulic Pipe,6,1286,7716,In Transit,10,Yes,,SP48,Credit,Paid
+05/15/2025,ORD38917,CUST8266,Retailer,Jaipur,Belt,10,548,5480,Cancelled,7,Yes,,SP42,Cash,Overdue
+02/12/2025,ORD28393,CUST3246,Retailer,Jaipur,Seal Kit,9,657,5913,Delayed,13,No,,SP45,Bank Transfer,Pending
+01/02/2025,ORD55545,CUST4609,Wholesaler,Pune,Gear,3,2714,8142,In Transit,11,Yes,Defective,SP40,UPI,Pending
+04/14/2025,ORD89254,CUST8337,Retailer,Indore,Bearing,11,871,9581,Delivered,12,No,,SP9,UPI,Overdue
+04/30/2025,ORD72176,CUST7687,Contractor,Lucknow,Bolt,7,1430,10010,Cancelled,7,No,,SP45,Cash,Overdue
+09/11/2025,ORD72746,CUST7522,Wholesaler,Chennai,Seal Kit,11,3659,40249,In Transit,7,Yes,Other,SP35,Bank Transfer,Paid
+02/14/2025,ORD95818,CUST7496,Contractor,Chennai,Filter,16,952,15232,In Transit,3,No,,SP28,UPI,Pending
+09/21/2025,ORD77486,CUST1183,Contractor,Kanpur,Filter,24,1413,33912,Delivered,7,No,,SP11,Credit,Overdue
+11/25/2025,ORD88935,CUST9810,Wholesaler,Delhi,Filter,7,3189,22323,In Transit,13,No,,SP37,Cash,Paid
+06/15/2025,ORD54747,CUST8808,Retailer,Bangalore,Filter,14,744,10416,Delayed,10,No,,SP25,Bank Transfer,Paid
+10/09/2025,ORD34636,CUST7051,Wholesaler,Delhi,Clutch Plate,3,3892,11676,Delivered,15,No,,SP8,UPI,Paid
+07/18/2025,ORD53209,CUST8910,Contractor,Kanpur,Gear,8,1321,10568,Cancelled,6,Yes,,SP35,UPI,Paid
+11/28/2025,ORD24961,CUST6052,Retailer,Jaipur,Bolt,8,1193,9544,Delayed,13,Yes,Defective,SP46,Credit,Pending
+05/19/2025,ORD87904,CUST3964,Retailer,Bangalore,Seal Kit,36,657,23652,Cancelled,1,Yes,Defective,SP50,Credit,Overdue
+04/11/2025,ORD12361,CUST3023,Contractor,Pune,Bearing,14,627,8778,Delivered,11,No,,SP41,Cash,Pending
+05/21/2025,ORD32402,CUST1376,Wholesaler,Jaipur,Clutch Plate,5,2371,11855,In Transit,4,Yes,Other,SP39,Credit,Paid
+11/21/2025,ORD83504,CUST1256,Contractor,Jaipur,Bearing,5,627,3135,Cancelled,11,Yes,Defective,SP9,Bank Transfer,Paid
+07/17/2025,ORD95355,CUST7938,Retailer,Chennai,Hydraulic Pipe,33,672,22176,In Transit,8,No,,SP2,Bank Transfer,Pending
+12/20/2025,ORD22061,CUST5539,Wholesaler,Indore,Belt,13,3968,51584,Delayed,15,No,,SP44,UPI,Pending
+01/26/2025,ORD59863,CUST9892,Retailer,Bangalore,Hose,28,961,26908,Delayed,5,No,,SP15,Bank Transfer,Pending
+02/03/2025,ORD46790,CUST7239,Contractor,Jaipur,Seal Kit,21,1457,30597,Delayed,15,Yes,Late Delivery,SP33,Credit,Pending
+10/15/2025,ORD39968,CUST6786,Wholesaler,Jaipur,Bearing,9,3704,33336,Cancelled,4,No,,SP26,Bank Transfer,Overdue
+06/10/2025,ORD41501,CUST3527,Contractor,Delhi,Filter,19,1347,25593,Cancelled,1,No,,SP16,Credit,Overdue
+07/29/2025,ORD89964,CUST4578,Contractor,Indore,Hydraulic Pipe,11,1481,16291,Delayed,14,Yes,Late Delivery,SP2,Bank Transfer,Pending
+01/31/2025,ORD57340,CUST1522,Wholesaler,Chennai,Seal Kit,7,2821,19747,Cancelled,3,Yes,Defective,SP30,Credit,Pending
+03/30/2025,ORD89103,CUST4213,Contractor,Delhi,Filter,18,1065,19170,Cancelled,15,Yes,,SP21,Bank Transfer,Overdue
+06/26/2025,ORD97419,CUST1078,Wholesaler,Kanpur,Seal Kit,3,2129,6387,Cancelled,3,No,,SP36,Bank Transfer,Paid
+07/01/2025,ORD15039,CUST3173,Wholesaler,Delhi,Hydraulic Pipe,8,2047,16376,In Transit,9,Yes,Late Delivery,SP14,Bank Transfer,Paid
+02/03/2025,ORD28254,CUST8602,Wholesaler,Indore,Hose,6,3537,21222,Cancelled,10,No,,SP13,Cash,Overdue
+02/21/2025,ORD24637,CUST3330,Contractor,Kanpur,Clutch Plate,22,659,14498,Delayed,14,Yes,Other,SP23,Credit,Pending
+05/16/2025,ORD29528,CUST8112,Retailer,Jaipur,Bearing,27,413,11151,Delivered,9,No,,SP32,Credit,Overdue
+04/09/2025,ORD82614,CUST6735,Wholesaler,Lucknow,Hydraulic Pipe,8,3954,31632,Delivered,5,No,,SP3,Cash,Overdue
+04/29/2025,ORD52490,CUST2536,Wholesaler,Pune,Filter,13,3847,50011,Delayed,6,No,,SP21,Credit,Overdue
+08/21/2025,ORD14096,CUST7846,Retailer,Chennai,Filter,16,856,13696,Delivered,7,No,,SP13,Credit,Pending
+05/09/2025,ORD60498,CUST2564,Wholesaler,Chennai,Gear,13,2650,34450,Cancelled,6,No,,SP47,Credit,Pending
+05/12/2025,ORD23304,CUST3847,Contractor,Jaipur,Bolt,20,1127,22540,Delivered,9,No,,SP26,Credit,Paid
+10/29/2025,ORD91452,CUST1970,Contractor,Jaipur,Hose,6,1483,8898,In Transit,1,Yes,,SP39,Bank Transfer,Paid
+08/12/2025,ORD74758,CUST1971,Retailer,Indore,Clutch Plate,7,1029,7203,Delayed,12,Yes,Wrong Item,SP44,UPI,Pending
+04/27/2025,ORD98696,CUST2637,Contractor,Chennai,Hose,12,1069,12828,Delivered,5,No,,SP6,Bank Transfer,Overdue
+03/19/2025,ORD17495,CUST3379,Wholesaler,Lucknow,Hose,9,2609,23481,Delayed,1,Yes,,SP12,Credit,Paid
+05/07/2025,ORD43469,CUST3171,Contractor,Bangalore,Clutch Plate,15,1504,22560,Cancelled,8,Yes,,SP40,Cash,Paid
+06/19/2025,ORD48378,CUST1397,Retailer,Indore,Hydraulic Pipe,17,387,6579,In Transit,11,No,,SP16,UPI,Overdue
+07/10/2025,ORD39494,CUST2385,Retailer,Delhi,Bearing,35,795,27825,Delivered,11,Yes,Late Delivery,SP2,UPI,Paid
+12/16/2025,ORD86617,CUST2879,Wholesaler,Bangalore,Bearing,9,3849,34641,Delayed,13,Yes,Other,SP14,Credit,Overdue
+02/27/2025,ORD66015,CUST3314,Contractor,Pune,Bolt,20,1601,32020,In Transit,14,Yes,Wrong Item,SP7,Credit,Pending
+10/18/2025,ORD19898,CUST6279,Wholesaler,Bangalore,Hose,13,2943,38259,Cancelled,13,No,,SP8,Cash,Pending
+03/12/2025,ORD84039,CUST9418,Wholesaler,Bangalore,Filter,3,2905,8715,Delayed,6,Yes,Late Delivery,SP13,Cash,Pending
+05/21/2025,ORD51654,CUST1837,Wholesaler,Delhi,Bearing,3,2268,6804,Cancelled,12,Yes,,SP32,Cash,Paid
+06/08/2025,ORD93617,CUST6672,Retailer,Delhi,Bearing,25,815,20375,Cancelled,8,No,,SP4,Credit,Overdue
+01/25/2025,ORD45677,CUST1139,Retailer,Kanpur,Hydraulic Pipe,31,1001,31031,Cancelled,11,No,,SP20,Cash,Overdue
+12/31/2025,ORD29162,CUST4933,Retailer,Jaipur,Seal Kit,37,398,14726,Delivered,2,Yes,,SP43,Credit,Pending
+03/30/2025,ORD19394,CUST1794,Contractor,Lucknow,Gear,11,1100,12100,Delayed,7,Yes,Defective,SP35,Bank Transfer,Paid
+03/18/2025,ORD10382,CUST2614,Wholesaler,Kanpur,Seal Kit,13,3120,40560,In Transit,6,Yes,Wrong Item,SP3,Credit,Overdue
+02/09/2025,ORD98095,CUST7336,Retailer,Pune,Belt,19,725,13775,Delivered,4,Yes,Other,SP16,UPI,Overdue
+01/07/2025,ORD71060,CUST9360,Wholesaler,Indore,Filter,9,2987,26883,In Transit,1,Yes,Defective,SP23,Credit,Paid
+05/12/2025,ORD23070,CUST1825,Contractor,Bangalore,Bolt,18,833,14994,Cancelled,4,No,,SP36,Bank Transfer,Paid
+12/01/2025,ORD97987,CUST9734,Contractor,Lucknow,Gear,9,1043,9387,Cancelled,1,No,,SP6,Cash,Overdue
+02/11/2025,ORD91555,CUST5338,Retailer,Indore,Clutch Plate,21,672,14112,Cancelled,10,No,,SP10,UPI,Pending
+06/23/2025,ORD61050,CUST2882,Retailer,Chennai,Filter,32,810,25920,Delivered,4,No,,SP29,Cash,Overdue
+12/12/2025,ORD75670,CUST9199,Wholesaler,Jaipur,Bearing,9,2492,22428,Delayed,7,Yes,Wrong Item,SP48,UPI,Pending
+08/14/2025,ORD81290,CUST4584,Retailer,Delhi,Clutch Plate,28,806,22568,In Transit,8,Yes,Wrong Item,SP35,UPI,Overdue
+05/27/2025,ORD16099,CUST3717,Contractor,Chennai,Hose,25,1191,29775,Cancelled,2,No,,SP20,UPI,Pending
+04/01/2025,ORD74780,CUST7951,Retailer,Kanpur,Hose,5,603,3015,Delivered,2,No,,SP27,Cash,Overdue
+06/02/2025,ORD32821,CUST2675,Wholesaler,Lucknow,Bearing,7,3047,21329,In Transit,2,No,,SP35,UPI,Paid
+08/01/2025,ORD44331,CUST8851,Retailer,Delhi,Hydraulic Pipe,29,620,17980,Cancelled,9,No,,SP38,UPI,Paid
+04/21/2025,ORD59467,CUST4790,Contractor,Delhi,Bolt,12,1708,20496,In Transit,8,Yes,Other,SP47,Credit,Overdue
+02/10/2025,ORD55156,CUST3967,Wholesaler,Chennai,Gear,13,3318,43134,In Transit,8,Yes,Other,SP22,Credit,Pending
+02/02/2025,ORD15725,CUST5329,Wholesaler,Delhi,Belt,14,3918,54852,In Transit,10,Yes,Defective,SP35,UPI,Paid
+03/07/2025,ORD77313,CUST3570,Retailer,Indore,Filter,12,831,9972,In Transit,1,Yes,,SP8,UPI,Overdue
+10/26/2025,ORD62491,CUST1875,Contractor,Bangalore,Clutch Plate,25,1517,37925,Delayed,14,No,,SP19,UPI,Overdue
+11/04/2025,ORD17455,CUST6172,Wholesaler,Chennai,Bearing,4,3004,12016,Delivered,2,No,,SP35,UPI,Pending
+08/02/2025,ORD56654,CUST9466,Wholesaler,Pune,Seal Kit,12,3094,37128,Delivered,15,Yes,Other,SP5,UPI,Paid
+11/20/2025,ORD99746,CUST6134,Wholesaler,Jaipur,Hose,4,2835,11340,In Transit,14,Yes,Wrong Item,SP39,UPI,Pending
+06/30/2025,ORD68803,CUST3916,Wholesaler,Jaipur,Gear,9,3222,28998,Delayed,10,No,,SP14,UPI,Overdue
+09/17/2025,ORD19310,CUST2452,Retailer,Kanpur,Seal Kit,8,701,5608,In Transit,12,Yes,Defective,SP49,Credit,Overdue
+01/07/2025,ORD75482,CUST2259,Retailer,Jaipur,Filter,27,493,13311,In Transit,2,No,,SP15,Credit,Pending
+03/03/2025,ORD41729,CUST2259,Retailer,Bangalore,Seal Kit,26,574,14924,Delivered,13,Yes,Late Delivery,SP45,Cash,Paid
+09/01/2025,ORD98153,CUST3676,Retailer,Lucknow,Hydraulic Pipe,28,828,23184,Delayed,9,Yes,Late Delivery,SP45,UPI,Paid
+12/15/2025,ORD88341,CUST9981,Wholesaler,Pune,Bearing,10,3742,37420,Delayed,12,Yes,,SP41,Credit,Paid
+06/14/2025,ORD54829,CUST2734,Contractor,Bangalore,Hydraulic Pipe,6,977,5862,Delayed,9,Yes,Late Delivery,SP32,UPI,Paid
+02/24/2025,ORD33880,CUST4078,Retailer,Jaipur,Bolt,12,1012,12144,Cancelled,4,No,,SP23,Bank Transfer,Paid
+04/17/2025,ORD82726,CUST5123,Contractor,Lucknow,Hose,7,1242,8694,Cancelled,4,Yes,,SP16,Cash,Pending
+11/03/2025,ORD62421,CUST9541,Retailer,Lucknow,Bolt,32,1012,32384,Delayed,6,No,,SP9,Bank Transfer,Overdue
+01/17/2025,ORD83715,CUST3880,Wholesaler,Pune,Filter,10,3302,33020,In Transit,6,Yes,Other,SP26,Cash,Paid
+04/16/2025,ORD38284,CUST8708,Retailer,Kanpur,Belt,33,329,10857,Cancelled,12,Yes,Defective,SP31,Credit,Overdue
+05/31/2025,ORD11468,CUST3953,Wholesaler,Indore,Bearing,13,2351,30563,In Transit,12,No,,SP7,Credit,Paid
+07/30/2025,ORD98304,CUST5024,Retailer,Chennai,Hose,32,620,19840,Delayed,15,Yes,Defective,SP35,Cash,Overdue
+06/08/2025,ORD48035,CUST5398,Wholesaler,Chennai,Hydraulic Pipe,15,3990,59850,Delayed,3,Yes,Wrong Item,SP45,Bank Transfer,Paid
+07/08/2025,ORD10959,CUST6040,Wholesaler,Bangalore,Belt,8,3436,27488,Delivered,2,No,,SP43,Cash,Pending
+08/02/2025,ORD45909,CUST1132,Contractor,Indore,Gear,13,1613,20969,Delayed,4,Yes,Wrong Item,SP30,Cash,Pending
+06/09/2025,ORD93399,CUST3199,Wholesaler,Indore,Clutch Plate,4,3401,13604,Delivered,9,Yes,Other,SP5,Cash,Paid
+11/26/2025,ORD36166,CUST6215,Contractor,Jaipur,Clutch Plate,23,1147,26381,In Transit,12,Yes,Defective,SP41,Credit,Paid
+09/03/2025,ORD60099,CUST7252,Wholesaler,Jaipur,Belt,12,2354,28248,In Transit,10,No,,SP15,Credit,Overdue
+07/16/2025,ORD22225,CUST5096,Retailer,Pune,Gear,39,1101,42939,In Transit,10,Yes,,SP15,Bank Transfer,Paid
+05/24/2025,ORD95682,CUST3437,Retailer,Indore,Bolt,29,734,21286,In Transit,9,Yes,Late Delivery,SP27,Credit,Paid
+06/03/2025,ORD98414,CUST9476,Retailer,Kanpur,Hose,21,513,10773,Cancelled,6,Yes,,SP25,UPI,Overdue
+05/11/2025,ORD14886,CUST9318,Wholesaler,Jaipur,Clutch Plate,15,2589,38835,In Transit,5,Yes,,SP12,UPI,Overdue
+03/10/2025,ORD82677,CUST6402,Wholesaler,Lucknow,Bolt,10,2550,25500,In Transit,6,Yes,,SP23,Credit,Overdue
+11/21/2025,ORD78558,CUST7114,Wholesaler,Indore,Filter,13,3772,49036,Delivered,4,No,,SP39,UPI,Pending
+06/17/2025,ORD37463,CUST6287,Wholesaler,Pune,Filter,9,2672,24048,Delivered,5,No,,SP8,Credit,Paid
+01/20/2025,ORD87583,CUST6574,Retailer,Indore,Bearing,40,820,32800,Cancelled,4,No,,SP19,UPI,Overdue
+07/13/2025,ORD77678,CUST8104,Contractor,Jaipur,Filter,22,1703,37466,Delayed,8,Yes,Other,SP45,Cash,Pending
+12/25/2025,ORD94210,CUST1364,Contractor,Jaipur,Bolt,6,1134,6804,Cancelled,15,Yes,Defective,SP2,Credit,Overdue
+05/14/2025,ORD68724,CUST2681,Contractor,Lucknow,Belt,19,1334,25346,Cancelled,7,No,,SP1,Bank Transfer,Paid
+10/05/2025,ORD76215,CUST7920,Contractor,Delhi,Gear,16,1606,25696,Delayed,5,Yes,Wrong Item,SP19,Credit,Pending
+11/09/2025,ORD93841,CUST8126,Retailer,Lucknow,Bolt,22,631,13882,Delivered,11,No,,SP27,UPI,Overdue
+10/23/2025,ORD40058,CUST8937,Wholesaler,Lucknow,Hydraulic Pipe,3,2277,6831,Delayed,15,Yes,,SP28,Cash,Pending
+12/26/2025,ORD80393,CUST3749,Contractor,Lucknow,Filter,7,1215,8505,Delivered,14,Yes,Late Delivery,SP4,Credit,Overdue
+06/15/2025,ORD74291,CUST8009,Retailer,Chennai,Belt,24,826,19824,Delivered,11,No,,SP49,Credit,Overdue
+11/28/2025,ORD47686,CUST5005,Retailer,Jaipur,Seal Kit,8,987,7896,Cancelled,4,No,,SP33,Bank Transfer,Paid
+01/10/2025,ORD21086,CUST1356,Wholesaler,Pune,Bearing,10,3124,31240,Cancelled,10,No,,SP6,Credit,Paid
+05/31/2025,ORD94240,CUST9252,Wholesaler,Lucknow,Bearing,14,3002,42028,Cancelled,6,No,,SP49,UPI,Paid
+04/21/2025,ORD60763,CUST6366,Retailer,Jaipur,Bearing,8,498,3984,Cancelled,4,No,,SP20,Bank Transfer,Paid
+11/18/2025,ORD88005,CUST5229,Contractor,Jaipur,Seal Kit,23,1373,31579,In Transit,4,Yes,,SP5,Credit,Paid
+04/24/2025,ORD58599,CUST8204,Retailer,Jaipur,Gear,35,1031,36085,Delivered,8,Yes,Defective,SP29,Bank Transfer,Pending
+07/02/2025,ORD70422,CUST8562,Wholesaler,Jaipur,Bearing,13,2846,36998,In Transit,7,Yes,Other,SP29,Bank Transfer,Overdue
+01/22/2025,ORD76773,CUST9001,Contractor,Bangalore,Hydraulic Pipe,19,1366,25954,Delayed,11,No,,SP42,Credit,Pending
+09/15/2025,ORD53815,CUST3266,Wholesaler,Lucknow,Hose,10,3535,35350,Cancelled,13,No,,SP2,Credit,Pending
+07/19/2025,ORD71044,CUST7879,Wholesaler,Bangalore,Hydraulic Pipe,3,2543,7629,In Transit,1,No,,SP27,UPI,Pending
+02/11/2025,ORD50386,CUST8293,Wholesaler,Lucknow,Hose,7,2180,15260,Delivered,6,No,,SP50,Credit,Overdue
+04/17/2025,ORD17785,CUST1953,Retailer,Delhi,Bolt,22,1056,23232,Delivered,13,No,,SP24,UPI,Pending
+09/17/2025,ORD29662,CUST4967,Contractor,Indore,Hydraulic Pipe,14,1100,15400,Delayed,11,No,,SP24,Credit,Pending
+04/03/2025,ORD36251,CUST3132,Wholesaler,Jaipur,Belt,3,3292,9876,Delivered,14,Yes,Late Delivery,SP30,Cash,Overdue
+02/10/2025,ORD19193,CUST1981,Contractor,Kanpur,Hydraulic Pipe,22,1340,29480,Cancelled,2,Yes,,SP45,UPI,Pending
+02/11/2025,ORD21372,CUST9972,Wholesaler,Pune,Clutch Plate,11,2440,26840,Cancelled,13,No,,SP26,UPI,Paid
+06/09/2025,ORD50162,CUST8706,Contractor,Bangalore,Belt,6,1645,9870,Cancelled,9,No,,SP43,Cash,Pending
+08/25/2025,ORD86487,CUST7743,Contractor,Jaipur,Belt,21,901,18921,Delivered,12,No,,SP46,Credit,Pending
+07/26/2025,ORD54969,CUST7142,Contractor,Delhi,Seal Kit,24,738,17712,Delayed,12,Yes,Wrong Item,SP45,Credit,Paid
+04/03/2025,ORD85268,CUST4046,Wholesaler,Bangalore,Belt,7,3751,26257,Delivered,6,No,,SP31,Credit,Overdue
+10/01/2025,ORD65355,CUST3862,Contractor,Chennai,Gear,12,712,8544,Delayed,2,Yes,Defective,SP35,UPI,Pending
+01/17/2025,ORD50413,CUST8938,Retailer,Indore,Filter,20,518,10360,Delivered,5,No,,SP47,Bank Transfer,Paid
+05/14/2025,ORD69664,CUST5902,Wholesaler,Indore,Bearing,3,2384,7152,Delayed,10,No,,SP19,Cash,Paid
+12/11/2025,ORD31821,CUST4701,Contractor,Bangalore,Hose,15,768,11520,Cancelled,7,No,,SP32,UPI,Pending
+02/18/2025,ORD36710,CUST2477,Wholesaler,Kanpur,Clutch Plate,4,3035,12140,In Transit,1,Yes,Late Delivery,SP33,Bank Transfer,Paid
+05/17/2025,ORD64841,CUST6214,Contractor,Pune,Clutch Plate,10,1679,16790,Delayed,11,Yes,Defective,SP32,Bank Transfer,Pending
+11/15/2025,ORD91248,CUST1948,Wholesaler,Indore,Gear,5,3988,19940,Cancelled,6,No,,SP34,Cash,Pending
+08/24/2025,ORD55241,CUST3913,Retailer,Kanpur,Seal Kit,18,1174,21132,Delivered,10,Yes,Late Delivery,SP35,Cash,Overdue
+01/22/2025,ORD17272,CUST4212,Retailer,Pune,Hydraulic Pipe,29,493,14297,Delayed,3,Yes,Late Delivery,SP11,Cash,Overdue
+11/08/2025,ORD58493,CUST8590,Wholesaler,Kanpur,Bolt,12,3506,42072,Delivered,3,Yes,,SP21,Credit,Pending
+04/09/2025,ORD48691,CUST2485,Wholesaler,Pune,Hydraulic Pipe,14,2822,39508,Delivered,4,Yes,Defective,SP22,Bank Transfer,Pending
+04/11/2025,ORD17074,CUST2028,Wholesaler,Lucknow,Hose,3,2388,7164,Delivered,13,No,,SP19,Cash,Pending
+08/14/2025,ORD79838,CUST2440,Retailer,Pune,Bolt,31,669,20739,Delayed,11,No,,SP21,UPI,Pending
+12/29/2025,ORD66643,CUST4889,Wholesaler,Indore,Clutch Plate,7,2245,15715,In Transit,10,Yes,Wrong Item,SP27,Bank Transfer,Pending
+03/20/2025,ORD17218,CUST7831,Retailer,Indore,Gear,11,323,3553,Cancelled,2,No,,SP42,UPI,Overdue
+11/12/2025,ORD22226,CUST1282,Wholesaler,Delhi,Seal Kit,13,2271,29523,In Transit,11,No,,SP9,Cash,Pending
+10/02/2025,ORD28532,CUST7838,Wholesaler,Chennai,Bearing,13,2171,28223,Cancelled,6,No,,SP11,UPI,Overdue
+10/19/2025,ORD59998,CUST3392,Retailer,Delhi,Seal Kit,17,946,16082,Delayed,8,Yes,Defective,SP1,Bank Transfer,Overdue
+04/28/2025,ORD28238,CUST6762,Wholesaler,Bangalore,Bearing,15,2271,34065,Cancelled,1,Yes,Wrong Item,SP10,Cash,Paid
+11/27/2025,ORD96639,CUST8590,Contractor,Indore,Seal Kit,14,1610,22540,In Transit,5,Yes,,SP30,Cash,Paid
+11/09/2025,ORD55829,CUST2447,Contractor,Indore,Clutch Plate,9,691,6219,Delayed,11,Yes,Wrong Item,SP41,UPI,Paid
+07/14/2025,ORD15756,CUST5719,Retailer,Delhi,Bearing,16,568,9088,Delivered,7,No,,SP20,UPI,Pending
+08/19/2025,ORD62315,CUST6588,Retailer,Delhi,Bolt,21,1191,25011,Delivered,11,No,,SP28,UPI,Overdue
+05/13/2025,ORD36769,CUST1577,Contractor,Pune,Belt,14,1325,18550,Cancelled,13,Yes,Wrong Item,SP33,UPI,Overdue
+09/18/2025,ORD76905,CUST8254,Wholesaler,Jaipur,Clutch Plate,9,3427,30843,In Transit,2,Yes,Other,SP43,Cash,Pending
+11/28/2025,ORD26774,CUST3261,Wholesaler,Delhi,Gear,4,3637,14548,In Transit,9,No,,SP1,Bank Transfer,Pending
+10/29/2025,ORD46319,CUST8327,Wholesaler,Pune,Bolt,6,3042,18252,Delivered,4,No,,SP8,Bank Transfer,Overdue
+10/28/2025,ORD52290,CUST5028,Contractor,Chennai,Hydraulic Pipe,13,750,9750,Delivered,5,No,,SP37,Cash,Pending
+04/30/2025,ORD50321,CUST8217,Wholesaler,Chennai,Seal Kit,6,3205,19230,Delayed,15,Yes,Other,SP31,Credit,Overdue
+01/29/2025,ORD83976,CUST6429,Retailer,Kanpur,Bearing,30,805,24150,Delivered,13,No,,SP33,UPI,Overdue
+09/28/2025,ORD64246,CUST6435,Contractor,Jaipur,Bearing,22,941,20702,Delayed,13,Yes,Wrong Item,SP34,Credit,Overdue
+10/02/2025,ORD10211,CUST2815,Contractor,Kanpur,Bearing,11,1364,15004,In Transit,1,No,,SP33,Bank Transfer,Pending
+10/02/2025,ORD49062,CUST7920,Retailer,Bangalore,Belt,36,814,29304,Delivered,10,No,,SP18,Bank Transfer,Overdue
+04/23/2025,ORD72866,CUST5404,Wholesaler,Indore,Clutch Plate,12,2972,35664,Delayed,3,Yes,Wrong Item,SP23,Credit,Paid
+09/02/2025,ORD52254,CUST6646,Contractor,Lucknow,Bearing,20,1600,32000,Delayed,9,No,,SP18,Cash,Overdue
+02/02/2025,ORD93376,CUST5769,Retailer,Jaipur,Bearing,32,754,24128,Delayed,13,Yes,Defective,SP40,UPI,Pending
+05/12/2025,ORD53862,CUST4670,Wholesaler,Indore,Belt,8,3612,28896,Delayed,2,No,,SP50,UPI,Pending
+02/27/2025,ORD90134,CUST7607,Wholesaler,Bangalore,Seal Kit,12,2874,34488,In Transit,15,Yes,Defective,SP37,Credit,Pending
+09/16/2025,ORD34076,CUST1999,Contractor,Pune,Belt,10,677,6770,Delivered,13,No,,SP37,UPI,Overdue
+11/24/2025,ORD30346,CUST3827,Retailer,Indore,Bearing,13,836,10868,Delayed,13,Yes,Late Delivery,SP50,Credit,Pending
+07/15/2025,ORD63767,CUST1799,Contractor,Indore,Belt,24,700,16800,Delivered,13,Yes,Late Delivery,SP1,Credit,Paid
+06/03/2025,ORD82554,CUST1082,Contractor,Pune,Clutch Plate,11,1498,16478,In Transit,6,No,,SP26,UPI,Paid
+06/27/2025,ORD52768,CUST5279,Retailer,Indore,Belt,6,653,3918,In Transit,10,Yes,Other,SP3,UPI,Pending
+05/17/2025,ORD62808,CUST3257,Retailer,Bangalore,Bearing,8,944,7552,Delayed,12,Yes,Other,SP45,Bank Transfer,Overdue
+10/21/2025,ORD18253,CUST2754,Wholesaler,Chennai,Seal Kit,8,2837,22696,Cancelled,12,Yes,,SP24,Cash,Paid
+02/13/2025,ORD56847,CUST6258,Wholesaler,Kanpur,Seal Kit,6,3763,22578,Delivered,11,No,,SP30,Bank Transfer,Pending
+10/09/2025,ORD28187,CUST2463,Wholesaler,Chennai,Belt,5,2853,14265,Delayed,4,No,,SP26,UPI,Overdue
+09/20/2025,ORD44995,CUST5727,Contractor,Jaipur,Bolt,18,1749,31482,Delivered,14,No,,SP22,Cash,Overdue
+10/16/2025,ORD84647,CUST2639,Retailer,Pune,Filter,35,683,23905,Delayed,2,Yes,,SP44,Bank Transfer,Pending
+02/19/2025,ORD50215,CUST3706,Contractor,Lucknow,Hose,25,805,20125,Cancelled,15,No,,SP40,Credit,Overdue
+12/11/2025,ORD42051,CUST9476,Wholesaler,Lucknow,Filter,7,2901,20307,Cancelled,7,No,,SP25,Bank Transfer,Overdue
+01/19/2025,ORD73099,CUST1307,Retailer,Lucknow,Clutch Plate,24,1042,25008,Delayed,11,Yes,Late Delivery,SP15,UPI,Overdue
+08/30/2025,ORD96146,CUST9071,Retailer,Pune,Clutch Plate,31,1119,34689,In Transit,3,Yes,,SP18,Cash,Pending
+07/27/2025,ORD41587,CUST5889,Retailer,Pune,Clutch Plate,18,668,12024,Cancelled,8,Yes,Defective,SP43,Cash,Paid
+03/05/2025,ORD53650,CUST5133,Retailer,Bangalore,Filter,19,1084,20596,Delayed,10,No,,SP16,Cash,Overdue
+05/15/2025,ORD80327,CUST8925,Wholesaler,Chennai,Bearing,8,3930,31440,Delayed,8,No,,SP26,Bank Transfer,Paid
+04/25/2025,ORD54906,CUST5429,Retailer,Bangalore,Hydraulic Pipe,11,702,7722,Delayed,15,No,,SP30,Credit,Overdue
+12/07/2025,ORD51166,CUST3484,Wholesaler,Kanpur,Bearing,11,2751,30261,Delayed,6,Yes,,SP23,UPI,Overdue
+11/03/2025,ORD49506,CUST8992,Wholesaler,Lucknow,Seal Kit,4,3338,13352,Cancelled,7,Yes,Wrong Item,SP34,Bank Transfer,Overdue
+11/24/2025,ORD25408,CUST4168,Retailer,Jaipur,Bearing,20,518,10360,Delayed,8,Yes,Late Delivery,SP2,UPI,Paid
+05/09/2025,ORD62487,CUST8284,Retailer,Pune,Hydraulic Pipe,36,985,35460,Cancelled,12,Yes,Late Delivery,SP8,Bank Transfer,Overdue
+06/13/2025,ORD84960,CUST6571,Contractor,Delhi,Seal Kit,10,1622,16220,Delayed,6,No,,SP3,Cash,Pending
+01/14/2025,ORD35029,CUST7361,Retailer,Pune,Bolt,9,771,6939,Delayed,10,Yes,Defective,SP49,Cash,Pending
+01/19/2025,ORD60229,CUST8536,Retailer,Indore,Bolt,36,856,30816,Cancelled,12,Yes,,SP21,Bank Transfer,Overdue
+02/20/2025,ORD62149,CUST3557,Retailer,Pune,Clutch Plate,20,980,19600,Cancelled,8,No,,SP44,Credit,Pending
+04/12/2025,ORD66156,CUST8975,Retailer,Kanpur,Clutch Plate,27,1020,27540,Cancelled,1,No,,SP4,UPI,Paid
+03/10/2025,ORD79989,CUST9820,Wholesaler,Kanpur,Hydraulic Pipe,15,2174,32610,In Transit,4,No,,SP7,Credit,Overdue
+01/04/2025,ORD19753,CUST5458,Wholesaler,Kanpur,Bolt,12,2958,35496,Delayed,3,No,,SP41,Bank Transfer,Overdue
+04/27/2025,ORD66651,CUST7638,Wholesaler,Kanpur,Clutch Plate,10,3458,34580,Cancelled,8,Yes,Late Delivery,SP34,Cash,Paid
+12/27/2025,ORD97498,CUST1180,Retailer,Delhi,Filter,19,1123,21337,Delayed,13,No,,SP24,Credit,Pending
+01/13/2025,ORD77327,CUST3852,Wholesaler,Lucknow,Bearing,13,2850,37050,In Transit,15,No,,SP38,Bank Transfer,Overdue
+02/04/2025,ORD28545,CUST9299,Wholesaler,Jaipur,Belt,12,2212,26544,Delivered,13,Yes,Wrong Item,SP13,Credit,Paid
+05/16/2025,ORD92132,CUST3726,Wholesaler,Lucknow,Bearing,15,2773,41595,Delivered,15,Yes,,SP32,Credit,Pending
+11/13/2025,ORD50125,CUST7460,Contractor,Lucknow,Filter,12,1158,13896,Cancelled,15,No,,SP45,Credit,Paid
+07/11/2025,ORD99973,CUST6194,Wholesaler,Indore,Hydraulic Pipe,4,2224,8896,Delivered,13,No,,SP6,Credit,Pending
+08/19/2025,ORD34586,CUST9375,Retailer,Delhi,Clutch Plate,14,359,5026,In Transit,9,Yes,,SP14,UPI,Overdue
+08/08/2025,ORD77238,CUST5930,Wholesaler,Pune,Seal Kit,15,3838,57570,Delayed,14,No,,SP6,Bank Transfer,Pending
+12/10/2025,ORD27639,CUST3716,Retailer,Delhi,Gear,21,977,20517,In Transit,4,Yes,Late Delivery,SP18,Cash,Paid
+02/26/2025,ORD34193,CUST8256,Wholesaler,Chennai,Seal Kit,6,3866,23196,Cancelled,1,Yes,Defective,SP33,UPI,Pending
+05/30/2025,ORD71435,CUST8911,Wholesaler,Delhi,Bolt,9,3354,30186,Cancelled,7,Yes,,SP16,UPI,Pending
+03/15/2025,ORD89128,CUST7114,Retailer,Delhi,Filter,31,969,30039,Cancelled,12,Yes,Other,SP12,Cash,Pending
+03/17/2025,ORD15478,CUST5619,Wholesaler,Jaipur,Seal Kit,3,3345,10035,Delayed,2,No,,SP37,Credit,Paid
+04/26/2025,ORD97986,CUST3651,Wholesaler,Jaipur,Hydraulic Pipe,13,2672,34736,Cancelled,5,No,,SP30,Bank Transfer,Paid
+10/29/2025,ORD90330,CUST2365,Wholesaler,Jaipur,Bolt,8,3470,27760,In Transit,10,Yes,Other,SP17,Cash,Overdue
+12/30/2025,ORD73772,CUST1253,Wholesaler,Kanpur,Hydraulic Pipe,5,2688,13440,Delivered,12,No,,SP44,Cash,Paid
+10/10/2025,ORD19063,CUST7123,Wholesaler,Pune,Hose,9,3115,28035,In Transit,10,No,,SP30,Cash,Pending
+05/22/2025,ORD32957,CUST2931,Wholesaler,Lucknow,Hose,4,3225,12900,In Transit,11,No,,SP47,Credit,Pending
+03/29/2025,ORD62629,CUST1056,Contractor,Chennai,Bearing,7,1467,10269,Delivered,9,No,,SP24,Bank Transfer,Overdue
+01/06/2025,ORD28555,CUST4799,Retailer,Kanpur,Clutch Plate,39,536,20904,Delayed,4,Yes,Defective,SP27,Bank Transfer,Pending
+05/03/2025,ORD52765,CUST2383,Retailer,Bangalore,Hydraulic Pipe,26,559,14534,Cancelled,10,Yes,Late Delivery,SP8,Cash,Paid
+02/11/2025,ORD49879,CUST1771,Wholesaler,Pune,Bearing,11,2500,27500,In Transit,2,No,,SP24,UPI,Overdue
+10/24/2025,ORD11564,CUST4613,Contractor,Lucknow,Filter,7,1609,11263,Cancelled,2,No,,SP45,Cash,Paid
+01/17/2025,ORD55272,CUST7730,Wholesaler,Bangalore,Bolt,12,2621,31452,Delivered,3,No,,SP45,UPI,Paid
+06/18/2025,ORD22218,CUST7425,Wholesaler,Indore,Seal Kit,15,2474,37110,Delayed,4,Yes,Other,SP25,Bank Transfer,Paid
+10/13/2025,ORD69447,CUST7614,Retailer,Bangalore,Filter,32,1178,37696,Delivered,1,No,,SP18,Credit,Pending
+06/16/2025,ORD95990,CUST8455,Wholesaler,Kanpur,Gear,13,3561,46293,Cancelled,13,Yes,Defective,SP15,Credit,Paid
+05/16/2025,ORD86040,CUST7884,Wholesaler,Bangalore,Clutch Plate,15,3023,45345,Delayed,14,No,,SP8,Cash,Pending
+10/05/2025,ORD46818,CUST9738,Retailer,Delhi,Hydraulic Pipe,33,1042,34386,In Transit,14,Yes,,SP6,Bank Transfer,Pending
+01/11/2025,ORD54683,CUST5743,Contractor,Chennai,Filter,5,1531,7655,Delayed,14,No,,SP31,UPI,Paid
+02/23/2025,ORD24090,CUST1839,Retailer,Bangalore,Filter,30,614,18420,Cancelled,6,No,,SP44,Bank Transfer,Pending
+06/24/2025,ORD70468,CUST3455,Retailer,Bangalore,Bearing,15,696,10440,In Transit,5,No,,SP18,Cash,Paid
+10/24/2025,ORD11365,CUST9314,Contractor,Indore,Belt,20,1314,26280,Cancelled,1,No,,SP25,Credit,Overdue
+07/28/2025,ORD18870,CUST4579,Wholesaler,Chennai,Belt,15,3122,46830,Cancelled,1,No,,SP29,UPI,Pending
+11/02/2025,ORD59097,CUST8674,Wholesaler,Delhi,Hose,12,3157,37884,Cancelled,3,No,,SP15,UPI,Pending
+10/29/2025,ORD34082,CUST8275,Wholesaler,Pune,Gear,3,3938,11814,Cancelled,13,Yes,Late Delivery,SP8,Credit,Overdue
+11/02/2025,ORD64977,CUST3824,Wholesaler,Chennai,Bolt,9,3105,27945,In Transit,5,Yes,Wrong Item,SP15,Credit,Overdue
+05/04/2025,ORD16800,CUST3344,Wholesaler,Kanpur,Hose,7,2573,18011,Cancelled,1,No,,SP46,Cash,Pending
+10/17/2025,ORD43893,CUST4712,Contractor,Delhi,Belt,23,1304,29992,In Transit,4,No,,SP29,UPI,Pending
+03/13/2025,ORD88484,CUST6005,Retailer,Pune,Bearing,37,651,24087,In Transit,8,Yes,Defective,SP25,Bank Transfer,Pending
+09/29/2025,ORD82834,CUST6510,Retailer,Indore,Seal Kit,35,1098,38430,Delayed,4,Yes,Defective,SP38,Cash,Pending
+03/27/2025,ORD57462,CUST6735,Wholesaler,Indore,Bearing,11,3642,40062,Delivered,6,Yes,Other,SP27,Bank Transfer,Paid
+07/06/2025,ORD53649,CUST1489,Contractor,Bangalore,Seal Kit,17,1727,29359,Cancelled,9,No,,SP2,Credit,Paid
+04/28/2025,ORD87344,CUST3130,Contractor,Chennai,Gear,11,753,8283,Cancelled,1,Yes,,SP46,Bank Transfer,Overdue
+07/25/2025,ORD64356,CUST4421,Contractor,Chennai,Seal Kit,19,1758,33402,Cancelled,3,No,,SP13,Cash,Pending
+03/22/2025,ORD50594,CUST6935,Wholesaler,Jaipur,Bearing,12,3674,44088,Delivered,8,No,,SP20,Bank Transfer,Paid
+08/07/2025,ORD11093,CUST4841,Retailer,Kanpur,Bearing,39,870,33930,Delivered,8,Yes,Defective,SP21,Cash,Overdue
+01/22/2025,ORD33435,CUST9635,Wholesaler,Bangalore,Hydraulic Pipe,8,3402,27216,Delivered,3,Yes,Wrong Item,SP44,Credit,Overdue
+12/27/2025,ORD95994,CUST1059,Wholesaler,Pune,Filter,8,2609,20872,Delayed,5,Yes,Other,SP18,UPI,Overdue
+03/12/2025,ORD96317,CUST2116,Wholesaler,Delhi,Hydraulic Pipe,9,2850,25650,In Transit,14,No,,SP21,Cash,Paid
+07/02/2025,ORD32428,CUST7647,Retailer,Bangalore,Hydraulic Pipe,22,474,10428,Delivered,4,No,,SP4,UPI,Overdue
+06/24/2025,ORD48319,CUST9894,Retailer,Kanpur,Hose,5,886,4430,Delayed,9,No,,SP10,Credit,Overdue
+10/12/2025,ORD38333,CUST7519,Wholesaler,Delhi,Belt,3,3629,10887,Delivered,14,No,,SP22,UPI,Overdue
+03/20/2025,ORD40031,CUST3204,Wholesaler,Jaipur,Filter,4,2548,10192,Delayed,9,Yes,,SP41,UPI,Paid
+02/18/2025,ORD57838,CUST1725,Retailer,Pune,Belt,36,923,33228,Cancelled,11,Yes,Defective,SP40,Credit,Pending
+02/07/2025,ORD84902,CUST3141,Wholesaler,Delhi,Gear,11,2316,25476,Delayed,3,Yes,Wrong Item,SP46,Credit,Overdue
+08/19/2025,ORD10491,CUST5401,Wholesaler,Kanpur,Filter,12,2697,32364,In Transit,10,Yes,Late Delivery,SP35,Bank Transfer,Pending
+03/05/2025,ORD20135,CUST8034,Wholesaler,Kanpur,Filter,4,2578,10312,In Transit,1,No,,SP22,UPI,Pending
+12/23/2025,ORD24509,CUST6075,Contractor,Chennai,Hydraulic Pipe,21,1557,32697,In Transit,10,No,,SP11,UPI,Paid
+06/27/2025,ORD88812,CUST2306,Wholesaler,Kanpur,Gear,5,2615,13075,Cancelled,12,No,,SP16,UPI,Overdue
+08/25/2025,ORD72916,CUST3815,Wholesaler,Indore,Hydraulic Pipe,6,3301,19806,Delayed,4,No,,SP20,UPI,Overdue
+09/11/2025,ORD31599,CUST7166,Wholesaler,Lucknow,Filter,4,2691,10764,Cancelled,13,No,,SP15,Cash,Paid
+11/11/2025,ORD84888,CUST1768,Contractor,Kanpur,Hydraulic Pipe,21,638,13398,Delayed,3,No,,SP31,UPI,Paid
+11/17/2025,ORD14007,CUST1816,Retailer,Indore,Bolt,9,729,6561,Delayed,8,Yes,Other,SP27,Credit,Pending
+03/27/2025,ORD63151,CUST7257,Retailer,Chennai,Bearing,28,567,15876,In Transit,15,Yes,Wrong Item,SP27,Credit,Paid
+11/01/2025,ORD21079,CUST5397,Wholesaler,Delhi,Gear,13,2680,34840,In Transit,8,Yes,Defective,SP46,Cash,Pending
+04/05/2025,ORD33891,CUST7488,Retailer,Indore,Gear,21,803,16863,Delayed,7,Yes,Defective,SP41,Cash,Overdue
+05/17/2025,ORD26498,CUST4649,Wholesaler,Kanpur,Clutch Plate,12,3080,36960,Delayed,8,No,,SP11,Credit,Overdue
+10/03/2025,ORD93541,CUST4970,Retailer,Lucknow,Belt,31,1010,31310,Cancelled,13,No,,SP6,Bank Transfer,Paid
+11/01/2025,ORD12605,CUST3765,Contractor,Chennai,Belt,9,1216,10944,Cancelled,12,Yes,Other,SP21,Cash,Paid
+04/14/2025,ORD28776,CUST1260,Retailer,Delhi,Bolt,32,607,19424,Cancelled,7,Yes,Late Delivery,SP20,Credit,Pending
+09/15/2025,ORD74079,CUST5086,Contractor,Lucknow,Clutch Plate,12,707,8484,Delayed,3,Yes,Defective,SP26,UPI,Overdue
+03/15/2025,ORD18017,CUST8092,Retailer,Bangalore,Clutch Plate,22,884,19448,In Transit,10,Yes,Late Delivery,SP15,UPI,Overdue
+01/10/2025,ORD46330,CUST6234,Wholesaler,Kanpur,Bearing,15,3410,51150,Delayed,3,No,,SP36,Credit,Pending
+08/22/2025,ORD35969,CUST5065,Contractor,Pune,Hose,11,640,7040,Cancelled,4,No,,SP22,Credit,Overdue
+12/14/2025,ORD37288,CUST1826,Wholesaler,Chennai,Hose,9,2635,23715,Delivered,14,Yes,Wrong Item,SP19,UPI,Pending
+01/12/2025,ORD93039,CUST9826,Retailer,Lucknow,Hose,34,461,15674,Delivered,4,Yes,Late Delivery,SP3,Bank Transfer,Paid
+07/24/2025,ORD16317,CUST3056,Wholesaler,Kanpur,Bearing,8,2196,17568,Delivered,8,Yes,Late Delivery,SP23,Bank Transfer,Overdue
+09/13/2025,ORD17096,CUST5370,Wholesaler,Delhi,Hydraulic Pipe,5,2311,11555,Delayed,6,No,,SP20,Cash,Paid
+10/31/2025,ORD91349,CUST3560,Wholesaler,Lucknow,Clutch Plate,4,2269,9076,Delayed,4,Yes,Other,SP50,Cash,Overdue
+02/16/2025,ORD42698,CUST6656,Wholesaler,Delhi,Clutch Plate,14,3521,49294,In Transit,12,No,,SP40,Bank Transfer,Paid
+11/12/2025,ORD71662,CUST2803,Retailer,Lucknow,Filter,25,666,16650,Cancelled,2,No,,SP28,Credit,Paid
+09/21/2025,ORD92811,CUST3153,Retailer,Indore,Belt,20,317,6340,Cancelled,2,No,,SP9,Cash,Overdue
+12/09/2025,ORD80313,CUST6974,Wholesaler,Jaipur,Hose,8,2269,18152,Delivered,14,Yes,Other,SP28,Cash,Pending
+01/22/2025,ORD47901,CUST3520,Wholesaler,Delhi,Clutch Plate,12,3151,37812,Cancelled,9,No,,SP43,UPI,Overdue
+08/17/2025,ORD70369,CUST2267,Retailer,Indore,Hose,18,1009,18162,Cancelled,1,Yes,,SP3,Cash,Paid
+02/10/2025,ORD47293,CUST7841,Wholesaler,Pune,Bolt,14,2443,34202,In Transit,8,Yes,,SP39,Credit,Paid
+05/24/2025,ORD61214,CUST2877,Retailer,Jaipur,Hose,40,835,33400,Delivered,7,No,,SP46,Bank Transfer,Paid
+09/28/2025,ORD99791,CUST6787,Retailer,Jaipur,Bolt,27,942,25434,Delivered,11,No,,SP22,UPI,Overdue
+10/02/2025,ORD31012,CUST7229,Contractor,Bangalore,Bearing,20,670,13400,Delivered,8,Yes,Other,SP11,Cash,Overdue
+11/23/2025,ORD82610,CUST2839,Retailer,Indore,Filter,14,947,13258,In Transit,8,Yes,Late Delivery,SP27,Bank Transfer,Paid
+08/27/2025,ORD77602,CUST4658,Wholesaler,Delhi,Seal Kit,6,2101,12606,Cancelled,10,No,,SP34,Bank Transfer,Paid
+11/25/2025,ORD43463,CUST6679,Retailer,Indore,Seal Kit,18,721,12978,Cancelled,15,Yes,Late Delivery,SP25,UPI,Pending
+10/16/2025,ORD14629,CUST8123,Wholesaler,Jaipur,Seal Kit,11,3481,38291,Cancelled,8,No,,SP5,Bank Transfer,Pending
+02/21/2025,ORD21010,CUST7962,Wholesaler,Indore,Clutch Plate,9,2093,18837,Delayed,11,No,,SP26,Credit,Pending
+05/08/2025,ORD21718,CUST9253,Contractor,Delhi,Filter,10,900,9000,Delivered,12,Yes,Wrong Item,SP23,Bank Transfer,Pending
+06/19/2025,ORD38039,CUST4935,Wholesaler,Bangalore,Filter,10,3627,36270,In Transit,1,Yes,Defective,SP25,UPI,Overdue
+10/13/2025,ORD73049,CUST2773,Contractor,Chennai,Belt,7,1360,9520,Delayed,9,No,,SP44,Credit,Paid
+02/22/2025,ORD28818,CUST5302,Contractor,Delhi,Bearing,15,1194,17910,Delayed,6,Yes,Defective,SP22,Bank Transfer,Overdue
+01/17/2025,ORD76490,CUST1597,Contractor,Kanpur,Filter,16,1538,24608,In Transit,9,No,,SP9,Bank Transfer,Pending
+02/19/2025,ORD61344,CUST4515,Contractor,Delhi,Hose,13,1109,14417,In Transit,13,Yes,Defective,SP2,Cash,Pending
+04/25/2025,ORD51008,CUST3578,Wholesaler,Indore,Hose,3,3007,9021,Delayed,2,No,,SP37,UPI,Pending
+05/19/2025,ORD64173,CUST7348,Wholesaler,Chennai,Seal Kit,12,3016,36192,In Transit,6,Yes,,SP39,UPI,Paid
+03/16/2025,ORD54148,CUST3542,Retailer,Bangalore,Clutch Plate,30,357,10710,Delivered,3,Yes,Wrong Item,SP3,Credit,Paid
+05/27/2025,ORD15105,CUST7099,Wholesaler,Jaipur,Filter,10,3747,37470,Delivered,3,No,,SP6,Bank Transfer,Overdue
+10/16/2025,ORD15698,CUST5299,Retailer,Pune,Seal Kit,15,1090,16350,Delivered,6,Yes,Other,SP26,UPI,Paid
+12/30/2025,ORD81075,CUST2880,Retailer,Chennai,Hose,13,799,10387,Delayed,13,No,,SP32,Cash,Overdue
+10/13/2025,ORD60019,CUST4173,Retailer,Jaipur,Gear,25,443,11075,Cancelled,7,No,,SP36,Bank Transfer,Pending
+06/05/2025,ORD30354,CUST1242,Wholesaler,Chennai,Bearing,15,2531,37965,In Transit,5,No,,SP13,Cash,Paid
+08/25/2025,ORD40763,CUST8569,Wholesaler,Pune,Hydraulic Pipe,8,2085,16680,In Transit,2,Yes,,SP3,Credit,Pending
+12/14/2025,ORD59892,CUST2995,Wholesaler,Indore,Gear,12,3561,42732,In Transit,11,No,,SP1,UPI,Paid
+01/13/2025,ORD44562,CUST8441,Wholesaler,Pune,Seal Kit,12,3706,44472,Delivered,14,Yes,,SP40,Credit,Overdue
+06/11/2025,ORD59593,CUST3343,Contractor,Indore,Filter,17,1747,29699,In Transit,5,Yes,Defective,SP15,Bank Transfer,Paid
+05/24/2025,ORD22220,CUST4244,Wholesaler,Pune,Seal Kit,4,2227,8908,Delivered,5,Yes,Late Delivery,SP6,Credit,Paid
+06/11/2025,ORD93385,CUST2897,Wholesaler,Bangalore,Bolt,7,2638,18466,Cancelled,1,No,,SP27,Cash,Overdue
+05/21/2025,ORD16260,CUST7330,Wholesaler,Bangalore,Gear,7,3352,23464,Cancelled,9,Yes,Defective,SP2,Credit,Paid
+05/15/2025,ORD56358,CUST7385,Retailer,Indore,Clutch Plate,35,428,14980,In Transit,8,No,,SP43,UPI,Overdue
+05/18/2025,ORD17163,CUST8454,Retailer,Indore,Bolt,19,519,9861,Cancelled,5,No,,SP40,UPI,Paid
+11/06/2025,ORD40103,CUST5045,Wholesaler,Pune,Hose,9,3531,31779,Delayed,2,Yes,Other,SP20,Cash,Paid
+07/17/2025,ORD12217,CUST4672,Wholesaler,Chennai,Belt,15,3656,54840,Cancelled,6,Yes,Defective,SP45,Cash,Pending
+09/08/2025,ORD61980,CUST4955,Wholesaler,Pune,Bolt,4,2054,8216,Cancelled,11,No,,SP19,UPI,Paid
+03/26/2025,ORD52220,CUST4700,Wholesaler,Jaipur,Bolt,9,3906,35154,Delayed,1,Yes,Late Delivery,SP29,Bank Transfer,Overdue
+07/24/2025,ORD70801,CUST5920,Retailer,Jaipur,Seal Kit,22,820,18040,Delayed,9,Yes,Other,SP1,Credit,Pending
+02/24/2025,ORD13323,CUST1877,Retailer,Bangalore,Filter,5,1071,5355,Delivered,8,No,,SP49,Credit,Overdue
+09/04/2025,ORD51051,CUST6078,Wholesaler,Kanpur,Hose,3,2909,8727,Delivered,2,Yes,Other,SP7,UPI,Paid
+01/19/2025,ORD46442,CUST1387,Wholesaler,Chennai,Gear,7,2586,18102,Delayed,2,No,,SP22,UPI,Pending
+05/24/2025,ORD39812,CUST4807,Contractor,Kanpur,Seal Kit,13,1756,22828,Cancelled,12,No,,SP24,Credit,Paid
+10/18/2025,ORD24273,CUST8865,Retailer,Delhi,Hose,19,668,12692,In Transit,15,Yes,Defective,SP20,Credit,Pending
+11/17/2025,ORD62981,CUST6701,Retailer,Kanpur,Belt,12,1057,12684,Cancelled,11,No,,SP16,Cash,Pending
+04/21/2025,ORD84439,CUST5971,Wholesaler,Jaipur,Bearing,7,3037,21259,Cancelled,12,Yes,Wrong Item,SP48,Bank Transfer,Overdue
+07/12/2025,ORD53197,CUST4991,Retailer,Chennai,Filter,29,866,25114,Cancelled,11,Yes,Late Delivery,SP45,Cash,Paid
+05/21/2025,ORD85563,CUST4289,Wholesaler,Pune,Filter,12,2799,33588,Cancelled,15,Yes,Other,SP1,Bank Transfer,Pending
+10/14/2025,ORD94028,CUST2659,Retailer,Bangalore,Hose,25,773,19325,In Transit,2,Yes,Other,SP9,Bank Transfer,Paid
+07/21/2025,ORD86997,CUST4079,Contractor,Lucknow,Hydraulic Pipe,16,1219,19504,Cancelled,4,No,,SP1,Cash,Pending
+12/06/2025,ORD92364,CUST6368,Wholesaler,Lucknow,Filter,3,3734,11202,In Transit,10,Yes,Late Delivery,SP43,Credit,Pending
+12/23/2025,ORD22983,CUST9863,Wholesaler,Jaipur,Belt,14,3194,44716,In Transit,6,No,,SP9,Cash,Pending
+01/13/2025,ORD91413,CUST3844,Wholesaler,Jaipur,Bolt,3,2098,6294,Delivered,13,Yes,Defective,SP6,Bank Transfer,Pending
+02/07/2025,ORD64431,CUST2153,Wholesaler,Bangalore,Hose,11,2528,27808,Delayed,13,Yes,Wrong Item,SP6,Credit,Paid
+01/25/2025,ORD98157,CUST9388,Wholesaler,Chennai,Hose,11,3748,41228,Delayed,11,No,,SP37,Cash,Overdue
+12/18/2025,ORD83489,CUST7633,Wholesaler,Bangalore,Bearing,6,3380,20280,In Transit,2,Yes,Late Delivery,SP43,Bank Transfer,Overdue
+03/05/2025,ORD74722,CUST8638,Contractor,Kanpur,Belt,15,1249,18735,Cancelled,2,Yes,Wrong Item,SP5,Credit,Paid
+01/11/2025,ORD63826,CUST4495,Retailer,Pune,Seal Kit,30,1141,34230,Delayed,2,No,,SP25,Cash,Overdue
+11/19/2025,ORD92231,CUST4659,Wholesaler,Delhi,Bearing,6,2846,17076,Delayed,13,Yes,Other,SP39,Credit,Pending
+09/17/2025,ORD34808,CUST6191,Contractor,Pune,Belt,18,1489,26802,Delayed,1,Yes,Wrong Item,SP15,Cash,Overdue
+10/20/2025,ORD39899,CUST3943,Wholesaler,Lucknow,Bearing,15,3842,57630,In Transit,15,No,,SP30,Cash,Paid
+07/14/2025,ORD88971,CUST4938,Contractor,Bangalore,Hydraulic Pipe,23,1762,40526,Delayed,14,Yes,Wrong Item,SP21,Credit,Overdue
+08/01/2025,ORD43719,CUST5229,Wholesaler,Indore,Seal Kit,7,3556,24892,In Transit,13,No,,SP50,UPI,Overdue
+02/27/2025,ORD25223,CUST2218,Contractor,Indore,Hose,11,694,7634,Cancelled,5,Yes,,SP46,Cash,Pending
+10/15/2025,ORD75494,CUST8846,Retailer,Pune,Clutch Plate,25,1019,25475,Delayed,10,Yes,Other,SP45,Credit,Pending
+09/29/2025,ORD72771,CUST1854,Contractor,Chennai,Clutch Plate,22,800,17600,In Transit,1,No,,SP25,Credit,Pending
+03/28/2025,ORD25234,CUST7757,Contractor,Chennai,Belt,16,646,10336,In Transit,3,Yes,Late Delivery,SP33,Bank Transfer,Paid
+10/02/2025,ORD10879,CUST3870,Wholesaler,Lucknow,Clutch Plate,13,3268,42484,Cancelled,8,Yes,Other,SP37,Credit,Overdue
+07/03/2025,ORD74076,CUST6174,Contractor,Lucknow,Gear,22,899,19778,Delayed,12,No,,SP18,Cash,Paid
+02/02/2025,ORD72846,CUST4548,Wholesaler,Jaipur,Filter,3,2447,7341,Cancelled,3,No,,SP26,UPI,Pending
+02/23/2025,ORD23554,CUST3626,Wholesaler,Lucknow,Seal Kit,7,3495,24465,In Transit,4,Yes,Defective,SP1,Cash,Pending
+07/23/2025,ORD42669,CUST1525,Wholesaler,Chennai,Bearing,13,2517,32721,In Transit,9,No,,SP15,Credit,Paid
+01/21/2025,ORD71827,CUST9547,Retailer,Kanpur,Gear,15,951,14265,Cancelled,4,No,,SP23,Bank Transfer,Overdue
+06/28/2025,ORD29575,CUST4012,Wholesaler,Delhi,Filter,5,2013,10065,Delivered,10,No,,SP2,Bank Transfer,Paid
+10/06/2025,ORD71598,CUST5151,Retailer,Pune,Belt,15,801,12015,Cancelled,13,Yes,Other,SP21,Cash,Paid
+11/16/2025,ORD52891,CUST6791,Retailer,Lucknow,Gear,6,318,1908,Delayed,15,Yes,Defective,SP33,Cash,Overdue
+06/05/2025,ORD80486,CUST5193,Contractor,Chennai,Bearing,17,954,16218,In Transit,12,Yes,Defective,SP14,UPI,Paid
+08/20/2025,ORD27647,CUST3113,Contractor,Kanpur,Clutch Plate,5,914,4570,In Transit,1,Yes,Late Delivery,SP44,Credit,Overdue
+05/21/2025,ORD35885,CUST8485,Wholesaler,Lucknow,Hose,12,2234,26808,Cancelled,13,Yes,,SP2,Cash,Pending
+12/30/2025,ORD61956,CUST4622,Wholesaler,Pune,Belt,15,2873,43095,Cancelled,14,No,,SP47,Bank Transfer,Paid
+05/08/2025,ORD37045,CUST1023,Wholesaler,Indore,Clutch Plate,7,3863,27041,Delayed,2,Yes,Other,SP7,UPI,Pending
+05/16/2025,ORD86059,CUST8607,Wholesaler,Delhi,Bolt,13,3119,40547,Delayed,5,No,,SP36,Cash,Paid
+06/18/2025,ORD95968,CUST2556,Wholesaler,Bangalore,Belt,7,2292,16044,Cancelled,14,Yes,,SP1,Credit,Pending
+02/19/2025,ORD25599,CUST6876,Wholesaler,Delhi,Clutch Plate,3,3339,10017,Cancelled,10,No,,SP7,Credit,Paid
+06/18/2025,ORD31289,CUST6429,Wholesaler,Lucknow,Bearing,14,2500,35000,In Transit,3,Yes,Late Delivery,SP33,Credit,Pending
+11/28/2025,ORD68334,CUST5983,Contractor,Kanpur,Clutch Plate,12,717,8604,Delayed,8,No,,SP12,Bank Transfer,Overdue
+12/13/2025,ORD36014,CUST6965,Retailer,Delhi,Gear,10,418,4180,Delayed,13,Yes,Late Delivery,SP21,UPI,Paid
+08/26/2025,ORD68369,CUST9901,Wholesaler,Chennai,Belt,3,2452,7356,Delivered,8,No,,SP35,Cash,Paid
+01/11/2025,ORD43387,CUST6877,Retailer,Delhi,Filter,12,1156,13872,Cancelled,2,No,,SP9,Credit,Overdue
+04/23/2025,ORD58231,CUST6381,Wholesaler,Indore,Clutch Plate,12,3800,45600,In Transit,1,No,,SP48,Bank Transfer,Overdue
+07/28/2025,ORD68058,CUST6262,Wholesaler,Bangalore,Filter,12,3243,38916,Delivered,2,Yes,Other,SP38,Credit,Paid
+12/29/2025,ORD50035,CUST6428,Retailer,Bangalore,Belt,14,752,10528,Delayed,6,Yes,Defective,SP25,Cash,Overdue
+10/19/2025,ORD56746,CUST9693,Retailer,Bangalore,Bolt,11,1199,13189,Delayed,11,Yes,Wrong Item,SP8,Credit,Paid
+07/14/2025,ORD78378,CUST7159,Wholesaler,Delhi,Bolt,11,2400,26400,Delayed,8,No,,SP44,Cash,Paid
+12/10/2025,ORD76530,CUST9457,Contractor,Kanpur,Bolt,25,1615,40375,Delayed,7,Yes,Defective,SP48,Credit,Overdue
+10/20/2025,ORD89206,CUST8850,Contractor,Chennai,Filter,7,1272,8904,Cancelled,15,Yes,Wrong Item,SP14,UPI,Overdue
+10/04/2025,ORD78032,CUST6779,Retailer,Chennai,Seal Kit,28,1051,29428,Cancelled,9,Yes,,SP50,Bank Transfer,Paid
+10/22/2025,ORD71264,CUST7486,Retailer,Kanpur,Bolt,5,960,4800,Delivered,8,Yes,Other,SP38,Bank Transfer,Overdue
+10/26/2025,ORD90179,CUST5869,Retailer,Indore,Clutch Plate,34,1000,34000,Delayed,14,No,,SP18,Cash,Paid
+08/20/2025,ORD62820,CUST3791,Wholesaler,Jaipur,Bearing,9,3311,29799,Delayed,5,Yes,Late Delivery,SP50,UPI,Pending
+10/18/2025,ORD24303,CUST7406,Wholesaler,Delhi,Hydraulic Pipe,6,2698,16188,In Transit,15,No,,SP41,Cash,Pending
+11/07/2025,ORD85012,CUST8031,Wholesaler,Lucknow,Seal Kit,8,2922,23376,In Transit,15,No,,SP22,UPI,Overdue
+10/10/2025,ORD19442,CUST7199,Retailer,Bangalore,Seal Kit,24,1143,27432,In Transit,5,Yes,Other,SP45,Credit,Paid
+08/15/2025,ORD95479,CUST2603,Retailer,Bangalore,Filter,29,396,11484,In Transit,6,Yes,Defective,SP32,Credit,Pending
+10/26/2025,ORD30541,CUST3434,Wholesaler,Kanpur,Hose,14,3457,48398,Delayed,5,Yes,Wrong Item,SP13,UPI,Overdue
+10/28/2025,ORD89169,CUST6571,Contractor,Chennai,Seal Kit,14,688,9632,In Transit,4,Yes,Wrong Item,SP44,UPI,Pending
+04/11/2025,ORD30790,CUST8513,Contractor,Kanpur,Clutch Plate,25,1277,31925,Delivered,5,No,,SP10,Bank Transfer,Overdue
+12/20/2025,ORD17029,CUST4086,Retailer,Chennai,Bearing,20,574,11480,Cancelled,8,Yes,Late Delivery,SP28,Bank Transfer,Paid
+10/27/2025,ORD41853,CUST6848,Retailer,Lucknow,Clutch Plate,27,1011,27297,Cancelled,1,Yes,Defective,SP3,UPI,Paid
+08/29/2025,ORD42961,CUST2206,Contractor,Kanpur,Belt,13,1143,14859,Delayed,10,No,,SP31,UPI,Paid
+03/23/2025,ORD24126,CUST5084,Wholesaler,Pune,Bearing,10,3386,33860,Delivered,14,No,,SP21,Cash,Pending
+07/27/2025,ORD23548,CUST3520,Contractor,Chennai,Bearing,21,1085,22785,Delivered,6,No,,SP19,Bank Transfer,Pending
+10/13/2025,ORD56229,CUST5068,Wholesaler,Delhi,Hydraulic Pipe,8,2757,22056,Delayed,13,No,,SP38,Bank Transfer,Paid
+03/06/2025,ORD63462,CUST4477,Contractor,Lucknow,Belt,4,1623,6492,Cancelled,8,No,,SP14,Credit,Overdue
+03/12/2025,ORD73983,CUST7716,Wholesaler,Kanpur,Bolt,7,3389,23723,Cancelled,1,Yes,,SP12,Credit,Pending
+10/17/2025,ORD59418,CUST3328,Contractor,Jaipur,Bolt,9,976,8784,In Transit,1,No,,SP24,Bank Transfer,Overdue
+01/12/2025,ORD62482,CUST2706,Contractor,Bangalore,Bolt,17,1546,26282,Delivered,15,Yes,Late Delivery,SP44,Cash,Paid
+01/20/2025,ORD17316,CUST4394,Wholesaler,Kanpur,Hydraulic Pipe,7,3252,22764,Delivered,8,No,,SP39,UPI,Paid
+02/28/2025,ORD60120,CUST3987,Retailer,Pune,Seal Kit,17,1002,17034,In Transit,13,Yes,,SP48,Cash,Overdue
+11/02/2025,ORD30650,CUST7191,Contractor,Chennai,Gear,4,1290,5160,In Transit,1,No,,SP6,Credit,Paid
+08/02/2025,ORD15521,CUST1911,Retailer,Chennai,Bearing,37,538,19906,Cancelled,8,No,,SP12,UPI,Paid
+06/11/2025,ORD47496,CUST6310,Contractor,Bangalore,Seal Kit,21,1511,31731,In Transit,15,Yes,Defective,SP26,Credit,Paid
+03/23/2025,ORD96538,CUST9495,Retailer,Delhi,Gear,15,731,10965,Delivered,15,No,,SP17,UPI,Overdue
+08/03/2025,ORD57929,CUST9245,Wholesaler,Lucknow,Bearing,14,3804,53256,Delayed,8,No,,SP1,UPI,Overdue
+01/10/2025,ORD94768,CUST7989,Wholesaler,Indore,Filter,5,3422,17110,Delayed,15,No,,SP12,Bank Transfer,Pending
+04/22/2025,ORD69381,CUST8631,Wholesaler,Indore,Filter,10,3121,31210,Delayed,1,No,,SP1,Bank Transfer,Pending
+06/12/2025,ORD72724,CUST8669,Contractor,Bangalore,Bolt,17,776,13192,In Transit,15,No,,SP10,Bank Transfer,Paid
+07/24/2025,ORD78478,CUST2004,Wholesaler,Chennai,Seal Kit,15,2300,34500,Cancelled,11,Yes,Other,SP17,Cash,Pending
+01/14/2025,ORD10171,CUST6596,Retailer,Kanpur,Filter,9,960,8640,Cancelled,1,No,,SP25,UPI,Overdue
+09/21/2025,ORD11386,CUST4297,Retailer,Pune,Belt,29,612,17748,Cancelled,14,No,,SP41,Cash,Paid
+08/27/2025,ORD86366,CUST9580,Retailer,Kanpur,Gear,16,1079,17264,Delayed,3,No,,SP16,Bank Transfer,Overdue
+12/18/2025,ORD45396,CUST2363,Contractor,Jaipur,Bolt,6,1781,10686,Delivered,10,No,,SP36,Cash,Overdue
+08/14/2025,ORD10362,CUST2941,Contractor,Bangalore,Bolt,20,1419,28380,Cancelled,14,Yes,Late Delivery,SP11,Cash,Pending
+08/28/2025,ORD95047,CUST2695,Wholesaler,Delhi,Filter,7,2119,14833,Delayed,4,Yes,Other,SP36,Bank Transfer,Overdue
+08/15/2025,ORD88263,CUST7214,Contractor,Bangalore,Bearing,24,1201,28824,Cancelled,2,Yes,Late Delivery,SP5,Cash,Paid
+10/20/2025,ORD10066,CUST1839,Contractor,Bangalore,Bolt,7,1616,11312,Delayed,1,Yes,Defective,SP24,Cash,Paid
+06/28/2025,ORD97179,CUST5735,Retailer,Bangalore,Bearing,19,1020,19380,In Transit,1,Yes,Defective,SP44,Credit,Overdue
+08/29/2025,ORD57772,CUST8755,Contractor,Indore,Filter,25,1283,32075,In Transit,14,No,,SP21,UPI,Overdue
+06/08/2025,ORD43345,CUST3736,Wholesaler,Lucknow,Bearing,9,3358,30222,Delayed,11,Yes,Defective,SP19,Cash,Pending
+05/26/2025,ORD24811,CUST6721,Wholesaler,Kanpur,Filter,7,2080,14560,Delayed,2,Yes,Wrong Item,SP30,Credit,Pending
+08/05/2025,ORD61835,CUST8328,Contractor,Jaipur,Seal Kit,7,1371,9597,Delivered,14,No,,SP22,UPI,Paid
+08/23/2025,ORD49476,CUST1760,Wholesaler,Lucknow,Seal Kit,7,3260,22820,Cancelled,9,Yes,Late Delivery,SP18,Cash,Overdue
+01/30/2025,ORD37713,CUST6528,Contractor,Jaipur,Bearing,13,692,8996,Delayed,8,No,,SP17,Bank Transfer,Paid
+10/17/2025,ORD90897,CUST8155,Contractor,Kanpur,Bearing,12,1365,16380,In Transit,6,Yes,Other,SP48,Cash,Paid
+03/01/2025,ORD21865,CUST1929,Wholesaler,Lucknow,Gear,11,2512,27632,Cancelled,11,No,,SP33,Bank Transfer,Overdue
+04/24/2025,ORD31750,CUST2251,Contractor,Kanpur,Clutch Plate,22,1443,31746,Delivered,9,Yes,Defective,SP43,UPI,Overdue
+12/22/2025,ORD36025,CUST5505,Wholesaler,Delhi,Bolt,5,2302,11510,Cancelled,5,Yes,Late Delivery,SP40,UPI,Overdue
+03/10/2025,ORD11134,CUST6487,Retailer,Lucknow,Hydraulic Pipe,39,1146,44694,In Transit,14,No,,SP36,Cash,Overdue
+11/09/2025,ORD28468,CUST2052,Retailer,Indore,Filter,21,923,19383,Delayed,8,No,,SP25,Cash,Pending
+03/31/2025,ORD86529,CUST5061,Contractor,Bangalore,Gear,19,1721,32699,Delayed,11,No,,SP12,Cash,Pending
+08/09/2025,ORD20292,CUST8504,Wholesaler,Chennai,Filter,8,3096,24768,Delivered,13,No,,SP23,Credit,Overdue
+04/03/2025,ORD65551,CUST8307,Retailer,Jaipur,Seal Kit,38,964,36632,Cancelled,10,No,,SP31,Bank Transfer,Pending
+05/23/2025,ORD53173,CUST9400,Retailer,Indore,Filter,23,370,8510,In Transit,5,Yes,Defective,SP40,Credit,Overdue
+10/25/2025,ORD37922,CUST7814,Retailer,Delhi,Clutch Plate,32,486,15552,Cancelled,6,Yes,,SP14,Bank Transfer,Pending
+05/08/2025,ORD77624,CUST1445,Retailer,Pune,Bearing,22,1161,25542,Delayed,13,No,,SP31,Credit,Pending
+12/09/2025,ORD55806,CUST7670,Wholesaler,Pune,Gear,8,2838,22704,Cancelled,3,Yes,Wrong Item,SP4,UPI,Paid
+12/03/2025,ORD64904,CUST6493,Wholesaler,Indore,Seal Kit,3,3774,11322,Delayed,4,Yes,Other,SP3,Credit,Overdue
+03/08/2025,ORD68918,CUST5907,Wholesaler,Kanpur,Hose,3,2436,7308,Cancelled,11,Yes,Other,SP5,UPI,Overdue
+11/29/2025,ORD31227,CUST5657,Contractor,Indore,Filter,15,1456,21840,In Transit,14,Yes,Defective,SP9,Cash,Paid
+10/06/2025,ORD11879,CUST9053,Wholesaler,Chennai,Seal Kit,10,3105,31050,Delivered,15,No,,SP27,Cash,Pending
+12/23/2025,ORD49165,CUST6680,Wholesaler,Lucknow,Seal Kit,9,2771,24939,In Transit,6,No,,SP21,Bank Transfer,Paid
+09/25/2025,ORD13764,CUST3707,Contractor,Chennai,Clutch Plate,8,755,6040,In Transit,15,No,,SP28,Cash,Pending
+11/11/2025,ORD45718,CUST7391,Wholesaler,Indore,Bearing,11,3027,33297,In Transit,12,No,,SP29,Cash,Pending
+03/20/2025,ORD15826,CUST4973,Contractor,Pune,Hose,25,943,23575,Cancelled,2,Yes,Wrong Item,SP48,Credit,Paid
+04/17/2025,ORD66700,CUST7252,Retailer,Jaipur,Hydraulic Pipe,13,1106,14378,Cancelled,15,No,,SP35,UPI,Paid
+08/07/2025,ORD80985,CUST6536,Contractor,Chennai,Filter,8,1683,13464,Cancelled,12,No,,SP2,Credit,Paid
+01/04/2025,ORD76298,CUST8915,Wholesaler,Bangalore,Seal Kit,6,3702,22212,Delayed,8,Yes,Defective,SP27,Credit,Overdue
+10/02/2025,ORD39826,CUST4635,Wholesaler,Indore,Clutch Plate,15,3549,53235,Delayed,8,Yes,Late Delivery,SP28,Credit,Paid
+11/29/2025,ORD26916,CUST8420,Retailer,Bangalore,Bolt,8,560,4480,Delayed,4,No,,SP34,Bank Transfer,Overdue
+10/27/2025,ORD71579,CUST4577,Contractor,Delhi,Bearing,18,1051,18918,In Transit,3,No,,SP29,Cash,Pending
+12/30/2025,ORD31393,CUST5170,Retailer,Delhi,Bearing,26,650,16900,Delayed,5,No,,SP34,Credit,Overdue
+08/19/2025,ORD70051,CUST1633,Wholesaler,Indore,Gear,4,2851,11404,Cancelled,9,Yes,Late Delivery,SP38,UPI,Overdue
+05/27/2025,ORD62393,CUST8540,Contractor,Kanpur,Seal Kit,16,1303,20848,Cancelled,10,Yes,Late Delivery,SP18,Bank Transfer,Overdue
+12/10/2025,ORD66522,CUST9183,Contractor,Kanpur,Hose,9,965,8685,Delivered,12,Yes,Late Delivery,SP35,Bank Transfer,Pending
+10/01/2025,ORD70980,CUST8171,Retailer,Delhi,Bolt,32,465,14880,In Transit,11,No,,SP21,Bank Transfer,Paid
+08/04/2025,ORD45990,CUST1520,Contractor,Bangalore,Belt,4,1736,6944,Delayed,4,Yes,Defective,SP9,Cash,Paid
+05/06/2025,ORD85487,CUST9382,Contractor,Delhi,Gear,11,1633,17963,Cancelled,2,No,,SP10,Credit,Paid
+07/02/2025,ORD65613,CUST1873,Retailer,Lucknow,Seal Kit,9,339,3051,Delivered,2,No,,SP14,Credit,Pending
+05/24/2025,ORD35916,CUST6342,Wholesaler,Jaipur,Filter,3,2264,6792,Cancelled,8,Yes,,SP50,UPI,Paid
+06/13/2025,ORD59934,CUST6993,Retailer,Jaipur,Clutch Plate,34,1013,34442,Delayed,6,No,,SP22,Bank Transfer,Overdue
+10/19/2025,ORD58608,CUST7026,Wholesaler,Delhi,Clutch Plate,8,3836,30688,In Transit,12,No,,SP9,Cash,Pending
+02/28/2025,ORD49369,CUST9420,Wholesaler,Lucknow,Hydraulic Pipe,4,3145,12580,In Transit,10,No,,SP11,Bank Transfer,Paid
+12/06/2025,ORD58099,CUST3349,Wholesaler,Delhi,Filter,13,3584,46592,In Transit,13,Yes,Other,SP42,Bank Transfer,Paid
+02/04/2025,ORD89987,CUST4030,Wholesaler,Pune,Hydraulic Pipe,8,3006,24048,Delayed,12,No,,SP21,Credit,Paid
+04/15/2025,ORD15290,CUST3220,Wholesaler,Bangalore,Belt,15,3275,49125,Delayed,8,Yes,Defective,SP33,Credit,Pending
+01/30/2025,ORD34713,CUST6937,Wholesaler,Kanpur,Bearing,14,3919,54866,Delivered,13,Yes,Late Delivery,SP19,Cash,Overdue
+12/26/2025,ORD32658,CUST4281,Contractor,Jaipur,Hose,13,645,8385,Delayed,2,Yes,Defective,SP36,Cash,Pending
+12/04/2025,ORD31596,CUST6793,Contractor,Bangalore,Clutch Plate,22,1763,38786,Delivered,12,Yes,Late Delivery,SP31,Bank Transfer,Paid
+03/11/2025,ORD95905,CUST4877,Wholesaler,Chennai,Clutch Plate,7,2832,19824,Delivered,2,Yes,Defective,SP14,Bank Transfer,Overdue
+04/30/2025,ORD44339,CUST9230,Contractor,Lucknow,Filter,6,1013,6078,In Transit,10,No,,SP45,Credit,Pending
+08/07/2025,ORD81678,CUST7815,Retailer,Pune,Bearing,36,544,19584,Delayed,14,Yes,Defective,SP50,Cash,Paid
+01/14/2025,ORD31682,CUST2414,Wholesaler,Kanpur,Seal Kit,4,2458,9832,Delivered,2,No,,SP38,Bank Transfer,Overdue
+01/18/2025,ORD31333,CUST9612,Wholesaler,Delhi,Seal Kit,11,3320,36520,Delivered,10,No,,SP44,UPI,Pending
+07/04/2025,ORD30680,CUST4084,Retailer,Pune,Gear,7,825,5775,In Transit,2,Yes,Wrong Item,SP21,UPI,Overdue
+12/23/2025,ORD37118,CUST2541,Contractor,Bangalore,Bearing,11,1482,16302,Cancelled,8,Yes,Late Delivery,SP46,Cash,Pending
+02/13/2025,ORD11487,CUST4566,Retailer,Pune,Gear,37,1112,41144,Cancelled,5,Yes,Late Delivery,SP2,Cash,Paid
+04/16/2025,ORD30825,CUST1375,Wholesaler,Kanpur,Hydraulic Pipe,15,2539,38085,Delayed,7,Yes,Other,SP5,Bank Transfer,Overdue
+09/01/2025,ORD61228,CUST6651,Wholesaler,Delhi,Filter,10,2710,27100,In Transit,6,No,,SP10,Credit,Paid
+07/13/2025,ORD37389,CUST2927,Wholesaler,Jaipur,Bolt,6,3356,20136,Cancelled,11,Yes,Defective,SP42,Cash,Pending
+12/20/2025,ORD67605,CUST1507,Wholesaler,Kanpur,Belt,15,2421,36315,Delivered,7,No,,SP30,Cash,Paid
+06/26/2025,ORD87831,CUST5602,Wholesaler,Jaipur,Belt,9,3405,30645,In Transit,14,Yes,Wrong Item,SP14,UPI,Paid
+01/15/2025,ORD74638,CUST2771,Wholesaler,Lucknow,Seal Kit,3,3600,10800,Delivered,10,No,,SP5,Bank Transfer,Overdue
+01/25/2025,ORD83326,CUST7895,Contractor,Kanpur,Hose,9,1042,9378,Delayed,4,Yes,Other,SP22,UPI,Pending
+05/27/2025,ORD81003,CUST9620,Contractor,Kanpur,Bearing,11,1558,17138,Delayed,10,Yes,,SP32,Credit,Paid
+09/26/2025,ORD52601,CUST9875,Wholesaler,Chennai,Clutch Plate,11,3936,43296,Delayed,12,No,,SP23,Bank Transfer,Paid
+04/19/2025,ORD91291,CUST2873,Contractor,Jaipur,Bolt,10,1236,12360,In Transit,13,Yes,Other,SP32,Credit,Overdue
+12/30/2025,ORD74099,CUST4202,Wholesaler,Jaipur,Hose,5,3951,19755,In Transit,9,Yes,Defective,SP17,Credit,Pending
+05/11/2025,ORD67537,CUST6965,Retailer,Indore,Belt,31,1118,34658,Delayed,9,No,,SP48,UPI,Overdue
+05/17/2025,ORD22879,CUST7437,Wholesaler,Kanpur,Filter,15,2180,32700,In Transit,1,No,,SP15,Cash,Pending
+06/20/2025,ORD55246,CUST3763,Retailer,Bangalore,Filter,30,338,10140,Delivered,5,No,,SP33,Bank Transfer,Paid
+09/20/2025,ORD23557,CUST2817,Contractor,Indore,Hydraulic Pipe,6,1357,8142,Cancelled,3,Yes,Late Delivery,SP46,Credit,Overdue
+07/14/2025,ORD18970,CUST2190,Retailer,Jaipur,Seal Kit,29,421,12209,Delivered,5,No,,SP2,Credit,Pending
+02/08/2025,ORD21708,CUST9460,Wholesaler,Chennai,Belt,14,3532,49448,Delivered,13,No,,SP22,Bank Transfer,Overdue
+11/19/2025,ORD45338,CUST7210,Retailer,Lucknow,Hydraulic Pipe,16,1059,16944,Cancelled,9,Yes,Other,SP33,Bank Transfer,Paid
+09/13/2025,ORD69254,CUST2466,Wholesaler,Indore,Bolt,6,2594,15564,Delayed,11,No,,SP18,Bank Transfer,Overdue
+07/01/2025,ORD98416,CUST7721,Contractor,Jaipur,Bolt,4,1072,4288,Delivered,14,Yes,Defective,SP39,UPI,Overdue
+03/12/2025,ORD29947,CUST9135,Retailer,Chennai,Hose,38,685,26030,Cancelled,15,No,,SP44,Credit,Overdue
+02/20/2025,ORD95410,CUST8291,Wholesaler,Kanpur,Belt,15,3086,46290,In Transit,9,No,,SP43,Cash,Overdue
+06/16/2025,ORD99021,CUST8388,Retailer,Delhi,Hose,21,330,6930,Delivered,7,No,,SP3,Cash,Paid
+04/07/2025,ORD63983,CUST5253,Retailer,Delhi,Hose,22,1135,24970,Delayed,9,No,,SP13,UPI,Pending
+01/18/2025,ORD12044,CUST7880,Wholesaler,Chennai,Filter,12,2677,32124,Delayed,15,Yes,Late Delivery,SP12,Bank Transfer,Pending
+05/26/2025,ORD90354,CUST7343,Retailer,Jaipur,Clutch Plate,23,441,10143,Delivered,12,No,,SP45,Bank Transfer,Pending
+03/08/2025,ORD72213,CUST6616,Wholesaler,Chennai,Seal Kit,3,3980,11940,Delivered,2,No,,SP48,Cash,Overdue
+08/17/2025,ORD36829,CUST5438,Retailer,Indore,Filter,23,1013,23299,Delayed,10,Yes,Wrong Item,SP21,Cash,Pending
+12/31/2025,ORD37899,CUST4734,Contractor,Chennai,Belt,12,1653,19836,Cancelled,12,Yes,Defective,SP4,Cash,Pending
+01/07/2025,ORD70964,CUST2694,Contractor,Chennai,Hydraulic Pipe,24,1291,30984,Cancelled,7,Yes,Wrong Item,SP3,Bank Transfer,Overdue
+06/04/2025,ORD83326,CUST5617,Retailer,Pune,Hydraulic Pipe,16,940,15040,In Transit,6,No,,SP50,Credit,Overdue
+04/14/2025,ORD93873,CUST4494,Retailer,Bangalore,Bearing,39,1129,44031,Cancelled,12,No,,SP26,UPI,Overdue
+10/12/2025,ORD26343,CUST4409,Wholesaler,Delhi,Bearing,9,3813,34317,Delayed,7,No,,SP41,UPI,Overdue
+08/30/2025,ORD22564,CUST2356,Contractor,Lucknow,Seal Kit,21,866,18186,Delivered,14,No,,SP3,Bank Transfer,Paid
+01/02/2025,ORD73916,CUST2979,Wholesaler,Pune,Belt,4,2155,8620,Delayed,15,No,,SP17,Bank Transfer,Pending
+12/31/2025,ORD95149,CUST2338,Retailer,Pune,Seal Kit,20,361,7220,Cancelled,6,No,,SP12,Bank Transfer,Pending
+04/19/2025,ORD97885,CUST9457,Wholesaler,Lucknow,Bearing,6,3017,18102,Cancelled,5,No,,SP30,Cash,Paid
+08/29/2025,ORD83441,CUST2982,Wholesaler,Chennai,Clutch Plate,6,2353,14118,Delayed,15,Yes,Wrong Item,SP6,Cash,Overdue
+03/25/2025,ORD31757,CUST7654,Retailer,Bangalore,Bolt,31,981,30411,Cancelled,7,Yes,Wrong Item,SP35,UPI,Pending
+04/15/2025,ORD81999,CUST4522,Wholesaler,Lucknow,Filter,4,2839,11356,Delayed,7,Yes,Defective,SP50,Cash,Paid
+04/07/2025,ORD99504,CUST8739,Retailer,Delhi,Bolt,33,347,11451,In Transit,8,Yes,,SP41,UPI,Overdue
+12/27/2025,ORD66969,CUST4683,Wholesaler,Chennai,Bolt,10,3639,36390,Delivered,10,Yes,Late Delivery,SP33,Bank Transfer,Overdue
+03/21/2025,ORD98131,CUST8130,Wholesaler,Bangalore,Hydraulic Pipe,11,2901,31911,Cancelled,15,Yes,,SP27,Bank Transfer,Paid
+09/01/2025,ORD47538,CUST5407,Retailer,Lucknow,Belt,25,752,18800,In Transit,7,No,,SP26,Bank Transfer,Overdue
+05/22/2025,ORD21771,CUST9353,Wholesaler,Chennai,Seal Kit,4,2914,11656,Delayed,8,No,,SP37,Bank Transfer,Paid
+01/21/2025,ORD35405,CUST6035,Wholesaler,Lucknow,Bearing,15,2305,34575,Delivered,3,No,,SP12,UPI,Overdue
+04/26/2025,ORD17647,CUST4550,Retailer,Chennai,Belt,21,653,13713,In Transit,15,No,,SP29,Credit,Paid
+01/06/2025,ORD90188,CUST1540,Wholesaler,Bangalore,Hydraulic Pipe,15,3557,53355,Delivered,12,No,,SP15,Bank Transfer,Paid
+08/10/2025,ORD77494,CUST6616,Contractor,Chennai,Bearing,12,1552,18624,Cancelled,12,No,,SP24,Cash,Paid
+06/25/2025,ORD83135,CUST4278,Wholesaler,Bangalore,Bolt,3,3474,10422,Delayed,14,Yes,Other,SP47,UPI,Overdue
+04/17/2025,ORD35444,CUST3228,Wholesaler,Bangalore,Belt,6,2444,14664,Delayed,3,Yes,,SP23,UPI,Paid
+09/24/2025,ORD40261,CUST8624,Retailer,Chennai,Hose,36,990,35640,In Transit,3,No,,SP49,Credit,Paid
+01/19/2025,ORD40549,CUST4758,Wholesaler,Bangalore,Bolt,3,3112,9336,Delayed,3,Yes,Late Delivery,SP3,Credit,Overdue
+08/17/2025,ORD11460,CUST5376,Wholesaler,Kanpur,Hose,6,3816,22896,In Transit,11,Yes,,SP33,Credit,Overdue
+05/24/2025,ORD58121,CUST7531,Wholesaler,Pune,Bearing,8,3322,26576,Cancelled,15,Yes,Late Delivery,SP30,Credit,Pending
+02/21/2025,ORD87652,CUST9581,Wholesaler,Lucknow,Gear,10,3944,39440,Cancelled,10,No,,SP35,Cash,Overdue
+11/18/2025,ORD60615,CUST5846,Contractor,Lucknow,Clutch Plate,13,1219,15847,In Transit,2,No,,SP32,Credit,Pending
+11/14/2025,ORD97650,CUST3577,Wholesaler,Jaipur,Hydraulic Pipe,3,2661,7983,In Transit,12,Yes,Other,SP13,UPI,Overdue
+09/29/2025,ORD57534,CUST4345,Contractor,Indore,Bearing,20,1738,34760,In Transit,11,Yes,Wrong Item,SP39,UPI,Overdue
+11/07/2025,ORD71439,CUST9484,Contractor,Kanpur,Hose,6,1362,8172,Delivered,4,Yes,Defective,SP39,Bank Transfer,Overdue
+12/12/2025,ORD65129,CUST6659,Wholesaler,Lucknow,Gear,13,3402,44226,Delivered,3,No,,SP1,UPI,Pending
+08/11/2025,ORD95111,CUST9585,Contractor,Jaipur,Bolt,16,1537,24592,In Transit,5,No,,SP27,UPI,Paid
+06/02/2025,ORD84480,CUST9714,Wholesaler,Jaipur,Hose,5,3145,15725,Delayed,12,Yes,Defective,SP15,Bank Transfer,Paid
+06/08/2025,ORD29219,CUST8695,Contractor,Jaipur,Bearing,8,811,6488,Delayed,6,No,,SP16,UPI,Pending
+04/16/2025,ORD85072,CUST7793,Wholesaler,Kanpur,Hydraulic Pipe,12,2689,32268,Delayed,1,Yes,,SP37,Bank Transfer,Pending
+05/27/2025,ORD64363,CUST6935,Retailer,Jaipur,Clutch Plate,17,376,6392,Cancelled,1,No,,SP14,Cash,Paid
+03/18/2025,ORD21932,CUST1257,Retailer,Chennai,Filter,18,689,12402,Cancelled,4,Yes,Late Delivery,SP48,UPI,Overdue
+08/25/2025,ORD36855,CUST4045,Wholesaler,Chennai,Hose,7,3880,27160,Cancelled,5,Yes,,SP5,UPI,Overdue
+07/20/2025,ORD10666,CUST2573,Retailer,Pune,Bolt,5,609,3045,Cancelled,7,Yes,Other,SP14,Credit,Pending
+06/08/2025,ORD49872,CUST8328,Retailer,Kanpur,Filter,37,665,24605,Delayed,11,No,,SP6,UPI,Pending
+01/30/2025,ORD90787,CUST1380,Wholesaler,Kanpur,Filter,4,3881,15524,Cancelled,5,No,,SP41,Cash,Paid
+05/27/2025,ORD55884,CUST9041,Wholesaler,Kanpur,Hydraulic Pipe,9,2891,26019,Delayed,5,No,,SP14,Credit,Overdue
+08/14/2025,ORD81971,CUST1933,Retailer,Lucknow,Bearing,37,886,32782,Delivered,11,No,,SP25,UPI,Pending
+02/14/2025,ORD82499,CUST4135,Retailer,Bangalore,Seal Kit,24,1057,25368,Cancelled,8,Yes,,SP34,Credit,Pending
+05/21/2025,ORD42179,CUST5325,Contractor,Lucknow,Bolt,23,1425,32775,Delayed,10,Yes,,SP3,UPI,Paid
+06/15/2025,ORD17570,CUST3454,Contractor,Kanpur,Bolt,20,1768,35360,Cancelled,5,No,,SP39,Credit,Pending
+04/24/2025,ORD49081,CUST4804,Contractor,Lucknow,Hydraulic Pipe,20,1430,28600,Delayed,3,Yes,Wrong Item,SP7,Bank Transfer,Pending
+01/17/2025,ORD40819,CUST9264,Retailer,Bangalore,Gear,5,833,4165,Delivered,4,No,,SP20,UPI,Overdue
+05/29/2025,ORD60038,CUST7998,Wholesaler,Delhi,Hydraulic Pipe,12,3643,43716,Delivered,4,No,,SP26,Bank Transfer,Pending
+05/22/2025,ORD70234,CUST8050,Wholesaler,Pune,Gear,9,2166,19494,In Transit,3,Yes,Late Delivery,SP3,Credit,Overdue
+10/22/2025,ORD99204,CUST7636,Contractor,Lucknow,Clutch Plate,21,1437,30177,Delivered,11,Yes,Defective,SP20,Cash,Pending
+09/24/2025,ORD88928,CUST4630,Retailer,Kanpur,Hose,28,434,12152,Cancelled,12,No,,SP1,Cash,Paid
+09/21/2025,ORD51129,CUST6171,Wholesaler,Delhi,Bolt,5,3200,16000,Delayed,13,No,,SP13,Cash,Paid
+01/16/2025,ORD18988,CUST4020,Wholesaler,Indore,Clutch Plate,10,2193,21930,Delivered,15,No,,SP36,Cash,Pending
+12/01/2025,ORD21877,CUST5836,Contractor,Pune,Hose,16,1365,21840,Delivered,15,No,,SP22,Cash,Overdue
+02/18/2025,ORD98059,CUST4647,Retailer,Jaipur,Seal Kit,33,383,12639,Cancelled,13,No,,SP5,UPI,Paid
+10/02/2025,ORD11503,CUST6098,Wholesaler,Chennai,Hose,14,2333,32662,Delayed,1,No,,SP45,Cash,Overdue
+08/05/2025,ORD20974,CUST3518,Retailer,Kanpur,Hose,13,376,4888,In Transit,5,No,,SP11,Credit,Paid
+10/16/2025,ORD44758,CUST1677,Wholesaler,Delhi,Hose,10,3787,37870,Delivered,15,No,,SP32,Bank Transfer,Overdue
+10/12/2025,ORD55712,CUST7313,Wholesaler,Chennai,Filter,7,3107,21749,Delivered,7,No,,SP7,Cash,Overdue
+04/03/2025,ORD64331,CUST3151,Wholesaler,Delhi,Hose,3,2795,8385,Delayed,2,No,,SP21,UPI,Overdue
+02/17/2025,ORD32022,CUST2804,Wholesaler,Pune,Seal Kit,9,2098,18882,Delivered,9,Yes,Defective,SP43,Credit,Overdue
+12/30/2025,ORD94550,CUST4768,Contractor,Kanpur,Hose,5,972,4860,Delayed,6,No,,SP38,Credit,Paid
+08/08/2025,ORD29745,CUST4623,Wholesaler,Pune,Hydraulic Pipe,13,2698,35074,Cancelled,9,Yes,Defective,SP38,UPI,Overdue
+02/25/2025,ORD84805,CUST7628,Contractor,Delhi,Hydraulic Pipe,15,663,9945,Delayed,3,Yes,Defective,SP10,Cash,Paid
+08/05/2025,ORD10771,CUST9501,Contractor,Pune,Belt,12,811,9732,Delivered,5,No,,SP48,UPI,Paid
+10/05/2025,ORD19879,CUST9184,Wholesaler,Pune,Hydraulic Pipe,3,3647,10941,In Transit,5,No,,SP37,Bank Transfer,Pending
+05/24/2025,ORD84191,CUST6773,Retailer,Delhi,Belt,5,904,4520,Delayed,14,Yes,Other,SP9,UPI,Pending
+06/24/2025,ORD62215,CUST8081,Retailer,Kanpur,Seal Kit,27,885,23895,Delivered,8,No,,SP10,Bank Transfer,Paid
+06/06/2025,ORD28753,CUST1263,Contractor,Indore,Clutch Plate,18,1507,27126,Cancelled,3,No,,SP13,Bank Transfer,Pending
+07/27/2025,ORD61188,CUST2402,Wholesaler,Lucknow,Hose,3,2196,6588,Cancelled,14,No,,SP32,Credit,Overdue
+11/19/2025,ORD62540,CUST3022,Retailer,Bangalore,Hydraulic Pipe,29,831,24099,Delayed,10,Yes,Wrong Item,SP44,UPI,Paid
+11/08/2025,ORD68456,CUST7358,Retailer,Pune,Gear,29,696,20184,In Transit,13,No,,SP28,Cash,Paid
+06/07/2025,ORD88219,CUST9553,Wholesaler,Chennai,Hydraulic Pipe,15,3927,58905,Cancelled,15,No,,SP31,Cash,Paid
+07/22/2025,ORD58441,CUST7200,Wholesaler,Chennai,Filter,14,3005,42070,Delayed,1,Yes,Defective,SP24,UPI,Paid
+04/16/2025,ORD21368,CUST3416,Retailer,Lucknow,Bearing,22,483,10626,In Transit,6,Yes,Late Delivery,SP48,UPI,Paid
+01/01/2025,ORD78288,CUST6259,Retailer,Indore,Belt,9,763,6867,In Transit,2,No,,SP4,Bank Transfer,Paid
+01/05/2025,ORD92042,CUST6897,Wholesaler,Kanpur,Clutch Plate,6,3571,21426,Delivered,4,Yes,,SP18,Bank Transfer,Pending
+01/09/2025,ORD53173,CUST4767,Retailer,Indore,Bearing,20,453,9060,In Transit,12,Yes,Defective,SP39,Cash,Paid
+10/24/2025,ORD45503,CUST5229,Wholesaler,Kanpur,Gear,15,3667,55005,Delayed,15,Yes,Late Delivery,SP2,UPI,Overdue
+04/24/2025,ORD44765,CUST4224,Retailer,Bangalore,Filter,39,454,17706,Delayed,1,Yes,Defective,SP8,UPI,Overdue
+03/17/2025,ORD39895,CUST2519,Wholesaler,Kanpur,Filter,12,3925,47100,Delivered,9,Yes,Defective,SP3,UPI,Paid
+06/09/2025,ORD31315,CUST7691,Contractor,Lucknow,Filter,20,1491,29820,In Transit,11,No,,SP24,UPI,Pending
+05/25/2025,ORD55459,CUST3088,Wholesaler,Jaipur,Hose,15,3438,51570,Delayed,9,Yes,Wrong Item,SP48,UPI,Overdue
+03/18/2025,ORD51230,CUST6092,Wholesaler,Indore,Bearing,5,3309,16545,Delayed,4,No,,SP8,Cash,Pending
+09/27/2025,ORD99071,CUST4056,Wholesaler,Delhi,Clutch Plate,3,2511,7533,Delayed,6,No,,SP15,Credit,Overdue
+08/30/2025,ORD30819,CUST1116,Wholesaler,Indore,Filter,9,2968,26712,Cancelled,7,No,,SP46,Cash,Overdue
+03/07/2025,ORD80822,CUST9945,Retailer,Bangalore,Hydraulic Pipe,25,1023,25575,Cancelled,2,Yes,Defective,SP41,UPI,Pending
+04/17/2025,ORD19470,CUST4524,Wholesaler,Jaipur,Seal Kit,8,3237,25896,In Transit,2,No,,SP50,Credit,Pending
+03/07/2025,ORD22488,CUST1564,Contractor,Bangalore,Hydraulic Pipe,6,1126,6756,Delayed,4,Yes,Defective,SP1,UPI,Paid
+05/23/2025,ORD47507,CUST6824,Wholesaler,Chennai,Belt,7,2721,19047,Cancelled,5,No,,SP14,Credit,Paid
+11/01/2025,ORD90259,CUST8845,Wholesaler,Pune,Gear,13,3743,48659,Delayed,4,Yes,Wrong Item,SP18,UPI,Paid
+11/15/2025,ORD66640,CUST8657,Wholesaler,Delhi,Gear,3,3536,10608,Delivered,12,Yes,Late Delivery,SP15,Bank Transfer,Pending
+11/04/2025,ORD88597,CUST9131,Wholesaler,Lucknow,Seal Kit,14,2728,38192,Cancelled,11,Yes,,SP34,Cash,Pending
+09/20/2025,ORD62883,CUST1879,Wholesaler,Chennai,Gear,8,3172,25376,In Transit,8,No,,SP14,UPI,Pending
+04/23/2025,ORD77498,CUST3090,Wholesaler,Bangalore,Hydraulic Pipe,12,3776,45312,Delivered,15,Yes,Wrong Item,SP8,Credit,Paid
+04/06/2025,ORD40030,CUST6267,Retailer,Indore,Seal Kit,7,1200,8400,Cancelled,1,No,,SP29,Credit,Overdue
+03/02/2025,ORD50920,CUST9607,Wholesaler,Kanpur,Belt,11,2948,32428,Delayed,8,No,,SP47,UPI,Pending
+01/04/2025,ORD70167,CUST1294,Retailer,Kanpur,Belt,29,720,20880,Delayed,7,Yes,Defective,SP44,UPI,Pending
+03/13/2025,ORD31240,CUST3533,Retailer,Pune,Bearing,39,430,16770,Delivered,10,Yes,,SP27,Credit,Pending
+10/12/2025,ORD44287,CUST8214,Wholesaler,Chennai,Belt,7,3450,24150,In Transit,10,Yes,Wrong Item,SP1,Bank Transfer,Overdue
+07/04/2025,ORD94390,CUST8059,Retailer,Chennai,Bolt,30,710,21300,Cancelled,1,No,,SP35,Bank Transfer,Paid
+02/18/2025,ORD33816,CUST4315,Contractor,Indore,Hydraulic Pipe,10,1296,12960,Delayed,10,Yes,Defective,SP34,Bank Transfer,Pending
+06/29/2025,ORD22855,CUST3523,Retailer,Indore,Bearing,12,329,3948,Cancelled,12,Yes,Other,SP36,Cash,Pending
+12/29/2025,ORD12487,CUST6028,Retailer,Kanpur,Belt,21,940,19740,Delivered,2,No,,SP47,Bank Transfer,Overdue
+06/29/2025,ORD57373,CUST7099,Wholesaler,Indore,Bearing,4,3275,13100,In Transit,8,Yes,Defective,SP14,UPI,Paid
+12/19/2025,ORD61626,CUST6512,Contractor,Bangalore,Bearing,19,1418,26942,Cancelled,7,No,,SP31,UPI,Pending
+10/18/2025,ORD37472,CUST6912,Contractor,Jaipur,Gear,10,1232,12320,Delivered,8,No,,SP39,Cash,Overdue
+06/27/2025,ORD38843,CUST1384,Retailer,Indore,Bearing,32,1105,35360,Cancelled,14,Yes,Wrong Item,SP13,Cash,Overdue
+09/08/2025,ORD63220,CUST2883,Contractor,Lucknow,Bolt,5,792,3960,Delivered,2,Yes,,SP7,Bank Transfer,Pending
+09/27/2025,ORD10029,CUST6043,Wholesaler,Indore,Bearing,14,2407,33698,Cancelled,5,No,,SP40,Credit,Paid
+05/14/2025,ORD86680,CUST1209,Wholesaler,Pune,Bolt,14,3074,43036,Cancelled,2,No,,SP50,Bank Transfer,Pending
+12/27/2025,ORD89377,CUST1303,Contractor,Indore,Gear,14,1585,22190,In Transit,9,Yes,Other,SP30,UPI,Pending
+12/08/2025,ORD40299,CUST7342,Contractor,Bangalore,Bearing,5,1796,8980,Cancelled,2,Yes,Wrong Item,SP49,Credit,Pending
+04/03/2025,ORD66668,CUST6006,Wholesaler,Kanpur,Bearing,3,2745,8235,Cancelled,10,No,,SP11,Bank Transfer,Pending
+11/14/2025,ORD71469,CUST2696,Wholesaler,Lucknow,Clutch Plate,13,2909,37817,In Transit,3,No,,SP30,Cash,Paid
+03/01/2025,ORD99298,CUST6499,Wholesaler,Indore,Gear,10,3384,33840,Cancelled,4,Yes,Other,SP1,UPI,Overdue
+06/24/2025,ORD63254,CUST9329,Wholesaler,Jaipur,Gear,3,3900,11700,Delayed,11,No,,SP13,Bank Transfer,Overdue
+07/13/2025,ORD72763,CUST5806,Contractor,Kanpur,Hose,17,1160,19720,Delayed,15,No,,SP4,Credit,Pending
+04/13/2025,ORD29710,CUST9028,Retailer,Jaipur,Filter,32,1121,35872,Delayed,10,No,,SP17,Bank Transfer,Overdue
+08/16/2025,ORD95959,CUST7344,Wholesaler,Jaipur,Hydraulic Pipe,12,3296,39552,Delayed,8,Yes,Late Delivery,SP23,Credit,Pending
+08/15/2025,ORD43127,CUST6238,Wholesaler,Delhi,Bearing,7,2048,14336,Delayed,4,No,,SP32,Credit,Overdue
+11/28/2025,ORD10728,CUST5471,Wholesaler,Jaipur,Clutch Plate,6,3314,19884,Delayed,6,Yes,Wrong Item,SP29,Bank Transfer,Pending
+10/11/2025,ORD14264,CUST8897,Wholesaler,Delhi,Clutch Plate,6,3089,18534,In Transit,4,No,,SP26,Credit,Paid
+11/07/2025,ORD25842,CUST5057,Retailer,Jaipur,Belt,24,1058,25392,Delivered,12,No,,SP50,Cash,Pending
+04/24/2025,ORD70109,CUST4424,Contractor,Delhi,Hydraulic Pipe,6,1320,7920,Delivered,12,No,,SP14,Credit,Overdue
+05/12/2025,ORD13842,CUST6148,Contractor,Pune,Bolt,8,1434,11472,Delayed,9,Yes,,SP29,UPI,Paid
+04/14/2025,ORD48188,CUST7464,Wholesaler,Bangalore,Hydraulic Pipe,13,2874,37362,Delayed,12,No,,SP28,Cash,Paid
+04/22/2025,ORD27890,CUST8957,Contractor,Kanpur,Filter,12,828,9936,Delayed,10,Yes,Defective,SP46,Bank Transfer,Paid
+01/28/2025,ORD21637,CUST1346,Contractor,Chennai,Filter,17,691,11747,Cancelled,13,Yes,,SP21,Cash,Pending
+06/03/2025,ORD77862,CUST5298,Contractor,Bangalore,Filter,22,1561,34342,In Transit,9,Yes,Wrong Item,SP2,UPI,Paid
+05/15/2025,ORD42979,CUST4521,Retailer,Lucknow,Filter,28,576,16128,Cancelled,9,Yes,Late Delivery,SP2,Bank Transfer,Overdue
+11/25/2025,ORD99949,CUST4005,Wholesaler,Jaipur,Bolt,5,3557,17785,Cancelled,1,No,,SP34,UPI,Pending
+08/10/2025,ORD71662,CUST1990,Wholesaler,Bangalore,Gear,13,3732,48516,Delivered,3,Yes,Wrong Item,SP47,UPI,Paid
+04/22/2025,ORD84709,CUST2798,Wholesaler,Chennai,Hose,10,2945,29450,Delayed,6,No,,SP44,Cash,Overdue
+04/17/2025,ORD42566,CUST9162,Wholesaler,Jaipur,Seal Kit,10,2018,20180,Delayed,15,Yes,Other,SP38,Cash,Paid
+11/18/2025,ORD63013,CUST6953,Wholesaler,Pune,Bolt,9,2547,22923,Delivered,8,Yes,Other,SP34,Credit,Overdue
+12/15/2025,ORD94605,CUST5937,Retailer,Bangalore,Seal Kit,22,824,18128,In Transit,13,Yes,Wrong Item,SP17,Bank Transfer,Pending
+04/20/2025,ORD66735,CUST6383,Retailer,Indore,Bolt,23,1198,27554,Delayed,10,Yes,Other,SP12,Cash,Overdue
+01/06/2025,ORD34791,CUST2928,Retailer,Bangalore,Seal Kit,37,550,20350,Cancelled,13,No,,SP16,Cash,Pending
+09/10/2025,ORD78060,CUST6334,Wholesaler,Indore,Hydraulic Pipe,7,3820,26740,Delivered,9,No,,SP48,Credit,Paid
+04/13/2025,ORD34404,CUST1551,Contractor,Bangalore,Clutch Plate,17,610,10370,Delayed,3,No,,SP40,Cash,Paid
+07/05/2025,ORD30834,CUST4386,Contractor,Delhi,Bearing,23,1423,32729,Cancelled,4,Yes,Defective,SP39,Credit,Paid
+07/03/2025,ORD62369,CUST6777,Contractor,Indore,Bolt,11,660,7260,Cancelled,10,Yes,Late Delivery,SP18,Cash,Paid
+12/16/2025,ORD70674,CUST4415,Contractor,Chennai,Bolt,7,898,6286,Delayed,4,Yes,,SP21,Cash,Paid
+05/30/2025,ORD26780,CUST4284,Retailer,Pune,Seal Kit,13,1016,13208,Delivered,13,No,,SP34,Credit,Paid
+06/04/2025,ORD79251,CUST3038,Contractor,Delhi,Hose,5,1309,6545,Delayed,9,No,,SP46,UPI,Paid
+09/22/2025,ORD57043,CUST8265,Wholesaler,Bangalore,Filter,6,3201,19206,In Transit,5,No,,SP41,Bank Transfer,Paid
+09/27/2025,ORD23759,CUST7139,Wholesaler,Pune,Seal Kit,5,2995,14975,In Transit,14,Yes,,SP9,UPI,Pending
+03/09/2025,ORD86923,CUST6816,Wholesaler,Pune,Seal Kit,8,2378,19024,Delayed,6,No,,SP44,UPI,Overdue
+09/27/2025,ORD96688,CUST2298,Wholesaler,Lucknow,Clutch Plate,12,2084,25008,In Transit,1,Yes,,SP28,Bank Transfer,Pending
+05/15/2025,ORD75772,CUST8429,Wholesaler,Jaipur,Gear,13,3636,47268,Delayed,1,No,,SP33,Bank Transfer,Overdue
+02/28/2025,ORD52642,CUST1498,Retailer,Chennai,Hydraulic Pipe,23,716,16468,Delayed,1,Yes,Late Delivery,SP2,UPI,Pending
+11/01/2025,ORD57331,CUST6679,Contractor,Lucknow,Hose,15,1281,19215,Delivered,14,Yes,,SP49,Credit,Overdue
+03/20/2025,ORD68541,CUST8186,Retailer,Lucknow,Hydraulic Pipe,33,1086,35838,Cancelled,11,No,,SP32,Bank Transfer,Pending
+10/22/2025,ORD33582,CUST7061,Wholesaler,Indore,Gear,5,2444,12220,Cancelled,3,No,,SP48,Credit,Pending
+11/02/2025,ORD71595,CUST1631,Contractor,Delhi,Filter,5,1183,5915,Delayed,15,No,,SP39,Bank Transfer,Overdue
+06/08/2025,ORD84604,CUST7816,Retailer,Bangalore,Hydraulic Pipe,11,746,8206,Cancelled,3,Yes,,SP22,UPI,Overdue
+09/08/2025,ORD25389,CUST3523,Wholesaler,Lucknow,Clutch Plate,12,2452,29424,Delayed,15,Yes,Wrong Item,SP50,UPI,Pending
+08/17/2025,ORD44538,CUST1341,Retailer,Jaipur,Hydraulic Pipe,12,1101,13212,In Transit,15,Yes,Other,SP10,UPI,Pending
+07/04/2025,ORD35866,CUST2028,Wholesaler,Indore,Clutch Plate,4,3420,13680,In Transit,5,Yes,Other,SP41,Cash,Paid
+06/23/2025,ORD47082,CUST6972,Wholesaler,Lucknow,Seal Kit,6,3618,21708,Delayed,6,No,,SP40,Bank Transfer,Pending
+08/11/2025,ORD34554,CUST3015,Contractor,Jaipur,Seal Kit,25,1039,25975,In Transit,6,No,,SP45,UPI,Pending
+09/18/2025,ORD17073,CUST6834,Wholesaler,Delhi,Hydraulic Pipe,15,3523,52845,Delivered,1,No,,SP49,Cash,Pending
+04/13/2025,ORD20414,CUST8760,Retailer,Pune,Clutch Plate,26,996,25896,Cancelled,9,No,,SP50,Credit,Paid
+11/17/2025,ORD85901,CUST8484,Contractor,Kanpur,Hose,16,1738,27808,Cancelled,15,Yes,,SP44,Credit,Paid
+12/09/2025,ORD99125,CUST7885,Retailer,Delhi,Seal Kit,38,818,31084,Delayed,11,Yes,Defective,SP3,Bank Transfer,Pending
+10/10/2025,ORD35808,CUST2282,Wholesaler,Pune,Gear,8,3722,29776,In Transit,3,Yes,Wrong Item,SP26,Bank Transfer,Paid
+01/17/2025,ORD90096,CUST4110,Wholesaler,Kanpur,Hose,12,2887,34644,In Transit,8,Yes,Wrong Item,SP1,Credit,Overdue
+10/14/2025,ORD93398,CUST8332,Wholesaler,Chennai,Gear,11,3090,33990,In Transit,9,No,,SP19,UPI,Overdue
+02/20/2025,ORD64029,CUST8418,Retailer,Jaipur,Belt,20,1065,21300,Delayed,15,Yes,Defective,SP35,Credit,Pending
+09/20/2025,ORD22151,CUST4040,Wholesaler,Indore,Bearing,14,3568,49952,Cancelled,7,No,,SP31,Bank Transfer,Paid
+07/31/2025,ORD50233,CUST5502,Wholesaler,Delhi,Hydraulic Pipe,10,3327,33270,In Transit,13,Yes,Other,SP39,UPI,Pending
+05/03/2025,ORD67978,CUST6361,Contractor,Pune,Seal Kit,19,1508,28652,Delayed,5,Yes,Late Delivery,SP25,UPI,Overdue
+02/15/2025,ORD50102,CUST5214,Retailer,Jaipur,Hose,26,555,14430,Delivered,13,No,,SP22,UPI,Pending
+06/09/2025,ORD95667,CUST3362,Wholesaler,Kanpur,Hydraulic Pipe,3,3928,11784,In Transit,11,No,,SP38,Cash,Overdue
+10/17/2025,ORD59156,CUST5395,Retailer,Jaipur,Belt,31,983,30473,Delivered,15,Yes,,SP12,Credit,Overdue
+03/16/2025,ORD41849,CUST3234,Retailer,Indore,Belt,40,802,32080,In Transit,3,Yes,Wrong Item,SP30,Credit,Paid
+09/06/2025,ORD83137,CUST5421,Wholesaler,Delhi,Belt,13,3458,44954,Delivered,4,No,,SP32,Bank Transfer,Overdue
+09/24/2025,ORD52831,CUST9122,Wholesaler,Kanpur,Bolt,7,3612,25284,Delayed,6,No,,SP44,Bank Transfer,Overdue
+08/19/2025,ORD96847,CUST7543,Contractor,Lucknow,Filter,20,1389,27780,Delivered,1,No,,SP22,Cash,Overdue
+03/09/2025,ORD61851,CUST8847,Retailer,Jaipur,Hydraulic Pipe,21,916,19236,Delayed,4,No,,SP15,Credit,Pending
+01/19/2025,ORD58187,CUST7735,Retailer,Pune,Hydraulic Pipe,32,663,21216,In Transit,15,No,,SP17,Credit,Paid
+02/01/2025,ORD48251,CUST3472,Wholesaler,Pune,Seal Kit,9,2907,26163,Delayed,8,Yes,Late Delivery,SP9,Cash,Paid
+06/16/2025,ORD20855,CUST2518,Wholesaler,Lucknow,Bolt,15,2696,40440,Cancelled,6,Yes,Wrong Item,SP15,Bank Transfer,Overdue
+06/13/2025,ORD16509,CUST9903,Wholesaler,Pune,Hydraulic Pipe,6,3868,23208,In Transit,14,Yes,,SP33,UPI,Pending
+07/30/2025,ORD36845,CUST4050,Wholesaler,Bangalore,Bolt,15,2571,38565,In Transit,4,Yes,,SP7,Cash,Pending
+01/21/2025,ORD76244,CUST2268,Wholesaler,Bangalore,Bolt,3,2744,8232,In Transit,3,Yes,,SP18,Bank Transfer,Pending
+12/02/2025,ORD48728,CUST7658,Wholesaler,Lucknow,Bolt,8,3735,29880,In Transit,8,Yes,Wrong Item,SP23,UPI,Paid
+02/27/2025,ORD48001,CUST4531,Contractor,Lucknow,Seal Kit,10,691,6910,Delayed,14,Yes,Other,SP31,Bank Transfer,Paid
+04/24/2025,ORD15262,CUST8014,Contractor,Pune,Bolt,23,913,20999,In Transit,2,No,,SP36,UPI,Pending
+06/23/2025,ORD36367,CUST8535,Contractor,Pune,Hydraulic Pipe,18,1089,19602,In Transit,1,No,,SP16,Cash,Overdue
+03/06/2025,ORD68126,CUST5620,Contractor,Kanpur,Gear,9,1447,13023,Cancelled,7,No,,SP26,Cash,Paid
+04/24/2025,ORD36377,CUST7581,Wholesaler,Pune,Belt,8,2695,21560,Delivered,7,Yes,Late Delivery,SP30,Bank Transfer,Pending
+06/23/2025,ORD29633,CUST7897,Contractor,Bangalore,Bearing,5,1095,5475,Cancelled,11,No,,SP48,Cash,Paid
+08/21/2025,ORD51167,CUST2847,Wholesaler,Delhi,Bolt,8,3850,30800,Cancelled,9,No,,SP3,UPI,Overdue
+01/02/2025,ORD51839,CUST8575,Contractor,Pune,Gear,9,770,6930,Delivered,14,No,,SP30,Credit,Paid
+05/04/2025,ORD57838,CUST4074,Contractor,Kanpur,Hose,4,1358,5432,Delayed,9,No,,SP47,Bank Transfer,Paid
+08/03/2025,ORD53364,CUST8750,Retailer,Delhi,Filter,23,492,11316,In Transit,14,Yes,,SP15,Cash,Paid
+05/19/2025,ORD33152,CUST7487,Contractor,Indore,Belt,20,1284,25680,Delayed,12,Yes,,SP2,Credit,Overdue
+01/18/2025,ORD49922,CUST2127,Retailer,Pune,Clutch Plate,24,857,20568,Delivered,13,No,,SP7,Cash,Overdue
+04/24/2025,ORD34951,CUST5660,Wholesaler,Jaipur,Clutch Plate,14,2507,35098,In Transit,7,Yes,Wrong Item,SP1,Bank Transfer,Pending
+12/29/2025,ORD58274,CUST5958,Wholesaler,Kanpur,Filter,14,3782,52948,Delivered,1,No,,SP8,UPI,Pending
+04/30/2025,ORD69092,CUST8355,Retailer,Delhi,Bearing,11,1105,12155,Cancelled,1,No,,SP29,Cash,Paid
+04/05/2025,ORD54696,CUST3779,Wholesaler,Kanpur,Hose,13,3678,47814,Cancelled,2,No,,SP42,Bank Transfer,Pending
+09/28/2025,ORD24213,CUST8438,Retailer,Jaipur,Filter,28,337,9436,Delayed,10,Yes,Other,SP48,Credit,Overdue
+10/16/2025,ORD41323,CUST1500,Contractor,Pune,Bolt,25,1310,32750,Delayed,15,Yes,Other,SP39,Credit,Paid
+11/30/2025,ORD19651,CUST8997,Wholesaler,Kanpur,Belt,7,3318,23226,Cancelled,1,No,,SP47,Bank Transfer,Paid
+07/17/2025,ORD55925,CUST5849,Contractor,Lucknow,Bearing,14,1769,24766,In Transit,15,No,,SP30,Cash,Overdue
+09/12/2025,ORD60095,CUST7040,Contractor,Delhi,Hydraulic Pipe,16,968,15488,Delivered,8,No,,SP28,Credit,Overdue
+04/04/2025,ORD69004,CUST2813,Contractor,Chennai,Belt,4,863,3452,Cancelled,13,Yes,Defective,SP36,UPI,Overdue
+01/11/2025,ORD25406,CUST1432,Contractor,Kanpur,Belt,4,739,2956,Delayed,14,Yes,,SP5,UPI,Paid
+01/26/2025,ORD35730,CUST3227,Retailer,Bangalore,Belt,15,840,12600,Delivered,6,No,,SP30,UPI,Pending
+01/26/2025,ORD21092,CUST5547,Contractor,Bangalore,Bearing,16,1637,26192,In Transit,15,Yes,Defective,SP37,Bank Transfer,Pending
+11/28/2025,ORD95988,CUST7573,Contractor,Indore,Belt,4,1605,6420,Cancelled,4,No,,SP39,Bank Transfer,Pending
+12/23/2025,ORD83784,CUST2836,Wholesaler,Chennai,Bearing,3,2725,8175,Delivered,4,No,,SP26,Credit,Overdue
+10/19/2025,ORD96887,CUST8529,Retailer,Indore,Seal Kit,16,660,10560,Delivered,1,No,,SP23,Cash,Pending
+08/28/2025,ORD44823,CUST9600,Retailer,Jaipur,Filter,17,671,11407,Delivered,9,Yes,Defective,SP32,UPI,Pending
+09/18/2025,ORD68887,CUST5622,Wholesaler,Bangalore,Filter,12,2488,29856,Delayed,14,No,,SP42,Bank Transfer,Paid
+10/02/2025,ORD40827,CUST7108,Retailer,Jaipur,Filter,12,481,5772,Delayed,3,Yes,Defective,SP40,Credit,Paid
+12/23/2025,ORD59802,CUST5164,Retailer,Jaipur,Gear,14,690,9660,Cancelled,2,Yes,,SP27,Credit,Paid
+07/09/2025,ORD41322,CUST1615,Wholesaler,Kanpur,Gear,6,3566,21396,Cancelled,9,Yes,Defective,SP21,UPI,Overdue
+03/09/2025,ORD77580,CUST8822,Retailer,Lucknow,Hose,20,637,12740,Delayed,3,No,,SP45,Credit,Paid
+03/11/2025,ORD88410,CUST5534,Contractor,Bangalore,Hydraulic Pipe,19,1632,31008,Delivered,2,Yes,,SP11,UPI,Overdue
+12/07/2025,ORD87232,CUST4227,Retailer,Indore,Clutch Plate,12,762,9144,In Transit,10,Yes,Wrong Item,SP9,Credit,Paid
+08/14/2025,ORD94513,CUST8538,Wholesaler,Jaipur,Clutch Plate,3,3624,10872,In Transit,10,No,,SP44,UPI,Pending
+11/26/2025,ORD94983,CUST1908,Wholesaler,Lucknow,Clutch Plate,10,3418,34180,Cancelled,12,No,,SP50,Cash,Pending
+06/03/2025,ORD36717,CUST2215,Wholesaler,Chennai,Hydraulic Pipe,6,2618,15708,Delayed,4,No,,SP16,Cash,Paid
+12/20/2025,ORD53309,CUST9109,Contractor,Lucknow,Bolt,22,888,19536,Cancelled,3,Yes,,SP18,Cash,Overdue
+04/07/2025,ORD59877,CUST7113,Wholesaler,Bangalore,Clutch Plate,9,2381,21429,Delayed,4,Yes,,SP7,UPI,Overdue
+07/13/2025,ORD70373,CUST1078,Retailer,Lucknow,Clutch Plate,6,709,4254,Delayed,4,No,,SP18,Cash,Paid
+02/04/2025,ORD12050,CUST5912,Wholesaler,Chennai,Filter,15,3533,52995,Cancelled,5,Yes,Late Delivery,SP18,Credit,Paid
+01/01/2025,ORD23999,CUST9594,Wholesaler,Pune,Seal Kit,11,3796,41756,Cancelled,10,Yes,Wrong Item,SP10,Credit,Pending
+08/18/2025,ORD52068,CUST4442,Contractor,Indore,Seal Kit,24,758,18192,Delivered,2,No,,SP46,UPI,Paid
+04/07/2025,ORD49264,CUST8504,Retailer,Lucknow,Belt,8,958,7664,Delivered,14,No,,SP19,Credit,Pending
+04/06/2025,ORD49569,CUST6477,Wholesaler,Lucknow,Hydraulic Pipe,9,2333,20997,Delivered,15,Yes,Defective,SP15,Bank Transfer,Overdue
+05/09/2025,ORD61037,CUST3779,Wholesaler,Chennai,Hose,12,2582,30984,Delivered,8,Yes,Other,SP16,Bank Transfer,Paid
+05/22/2025,ORD60452,CUST7275,Wholesaler,Delhi,Clutch Plate,7,2967,20769,Delivered,12,Yes,Other,SP4,Credit,Overdue
+09/27/2025,ORD20091,CUST1843,Retailer,Bangalore,Clutch Plate,11,700,7700,In Transit,6,Yes,Defective,SP17,Cash,Overdue
+04/01/2025,ORD10059,CUST3792,Retailer,Chennai,Hydraulic Pipe,11,799,8789,Delayed,7,Yes,Other,SP33,Cash,Overdue
+06/22/2025,ORD67163,CUST5146,Wholesaler,Pune,Seal Kit,14,3954,55356,Delayed,5,Yes,Wrong Item,SP14,Credit,Pending
+07/20/2025,ORD57140,CUST1202,Wholesaler,Chennai,Seal Kit,8,3925,31400,Delivered,6,No,,SP45,Bank Transfer,Overdue
+03/01/2025,ORD67572,CUST2620,Wholesaler,Lucknow,Filter,11,2349,25839,Delivered,12,No,,SP12,Bank Transfer,Overdue
+04/02/2025,ORD32306,CUST2403,Contractor,Pune,Gear,24,1179,28296,In Transit,10,No,,SP33,Cash,Pending
+02/26/2025,ORD47256,CUST1112,Contractor,Pune,Hose,20,1341,26820,Cancelled,15,Yes,,SP8,Bank Transfer,Paid
+07/31/2025,ORD52132,CUST3520,Wholesaler,Delhi,Gear,5,3680,18400,Delivered,2,No,,SP20,Cash,Paid
+01/27/2025,ORD91170,CUST9291,Contractor,Indore,Hydraulic Pipe,17,1630,27710,Cancelled,7,No,,SP40,Bank Transfer,Overdue
+02/07/2025,ORD81101,CUST3406,Wholesaler,Bangalore,Bearing,15,3228,48420,Delivered,4,No,,SP30,Bank Transfer,Overdue
+02/22/2025,ORD64570,CUST6114,Wholesaler,Indore,Gear,8,2391,19128,In Transit,12,Yes,,SP42,Cash,Paid
+02/20/2025,ORD34993,CUST2009,Contractor,Lucknow,Bearing,10,809,8090,Delayed,7,Yes,Wrong Item,SP19,Credit,Overdue
+05/09/2025,ORD11621,CUST3054,Contractor,Chennai,Hydraulic Pipe,16,956,15296,Cancelled,8,Yes,Wrong Item,SP50,Credit,Paid
+03/13/2025,ORD51043,CUST5045,Contractor,Indore,Bearing,11,1699,18689,Cancelled,8,Yes,Other,SP31,UPI,Paid
+06/09/2025,ORD27644,CUST4242,Retailer,Bangalore,Belt,30,781,23430,Delayed,1,No,,SP32,Credit,Paid
+01/21/2025,ORD68827,CUST6538,Wholesaler,Chennai,Hydraulic Pipe,14,2106,29484,Delivered,4,Yes,Defective,SP24,Cash,Paid
+12/19/2025,ORD98239,CUST9078,Contractor,Chennai,Hydraulic Pipe,18,881,15858,Delayed,5,Yes,Other,SP23,Bank Transfer,Paid
+08/12/2025,ORD97349,CUST9713,Wholesaler,Kanpur,Bearing,10,3728,37280,Cancelled,13,Yes,,SP36,Bank Transfer,Overdue
+04/05/2025,ORD38774,CUST2694,Retailer,Chennai,Seal Kit,17,690,11730,In Transit,11,Yes,Other,SP36,UPI,Overdue
+01/11/2025,ORD72666,CUST1650,Wholesaler,Indore,Bearing,13,3794,49322,In Transit,6,No,,SP50,Credit,Paid
+09/24/2025,ORD90503,CUST7016,Retailer,Kanpur,Gear,10,1042,10420,Cancelled,11,Yes,Defective,SP42,Credit,Pending
+05/08/2025,ORD50954,CUST8660,Wholesaler,Delhi,Clutch Plate,3,3669,11007,Cancelled,14,Yes,Other,SP31,Bank Transfer,Paid
+10/13/2025,ORD82296,CUST5874,Wholesaler,Indore,Belt,6,3602,21612,Delayed,8,No,,SP33,UPI,Overdue
+08/01/2025,ORD26416,CUST2158,Contractor,Kanpur,Seal Kit,4,1266,5064,Delayed,2,No,,SP36,Bank Transfer,Overdue
+07/03/2025,ORD46425,CUST3806,Wholesaler,Chennai,Clutch Plate,12,2681,32172,Delayed,2,Yes,Wrong Item,SP46,Cash,Overdue
+06/17/2025,ORD90259,CUST2102,Retailer,Lucknow,Hydraulic Pipe,11,895,9845,Cancelled,4,No,,SP8,Cash,Paid
+11/02/2025,ORD63834,CUST9157,Wholesaler,Indore,Clutch Plate,4,3377,13508,In Transit,14,No,,SP15,UPI,Pending
+11/06/2025,ORD11286,CUST6491,Wholesaler,Delhi,Hydraulic Pipe,4,3006,12024,In Transit,8,Yes,Wrong Item,SP16,Bank Transfer,Paid
+08/03/2025,ORD73814,CUST9230,Wholesaler,Bangalore,Bolt,14,2406,33684,In Transit,4,Yes,Wrong Item,SP34,Cash,Pending
+02/02/2025,ORD78986,CUST4769,Wholesaler,Lucknow,Hydraulic Pipe,13,2907,37791,Delayed,15,Yes,Defective,SP5,Credit,Pending
+06/12/2025,ORD86197,CUST7932,Contractor,Kanpur,Filter,10,744,7440,Delivered,5,Yes,Wrong Item,SP7,Cash,Overdue
+09/15/2025,ORD62789,CUST3653,Wholesaler,Kanpur,Bolt,9,3499,31491,Delayed,13,No,,SP44,Cash,Paid
+05/01/2025,ORD79802,CUST2565,Contractor,Delhi,Hose,17,1209,20553,Delayed,12,Yes,Defective,SP3,Credit,Paid
+09/14/2025,ORD30062,CUST5989,Retailer,Pune,Hydraulic Pipe,6,857,5142,Delivered,8,Yes,Wrong Item,SP34,Bank Transfer,Pending
+02/02/2025,ORD65654,CUST8710,Wholesaler,Bangalore,Hose,5,3555,17775,Delivered,5,No,,SP1,Credit,Overdue
+03/07/2025,ORD12700,CUST5589,Retailer,Kanpur,Hydraulic Pipe,36,561,20196,In Transit,12,Yes,Late Delivery,SP20,Credit,Paid
+01/23/2025,ORD63917,CUST6918,Retailer,Pune,Bolt,6,601,3606,Cancelled,1,Yes,Defective,SP41,Bank Transfer,Paid
+04/13/2025,ORD25985,CUST4840,Contractor,Lucknow,Clutch Plate,14,1532,21448,Delayed,3,Yes,Other,SP49,Credit,Overdue
+12/15/2025,ORD26764,CUST4801,Wholesaler,Lucknow,Belt,15,3762,56430,Cancelled,3,Yes,Other,SP25,Cash,Overdue
+09/25/2025,ORD88631,CUST9139,Wholesaler,Bangalore,Filter,9,2975,26775,Cancelled,15,No,,SP5,Credit,Overdue
+09/03/2025,ORD70911,CUST2252,Contractor,Chennai,Hose,23,1699,39077,Delivered,9,Yes,,SP30,Credit,Paid
+05/23/2025,ORD76411,CUST8807,Contractor,Kanpur,Bolt,12,1339,16068,Delivered,10,No,,SP21,Bank Transfer,Overdue
+09/14/2025,ORD63724,CUST9352,Contractor,Pune,Filter,11,1174,12914,Delivered,9,Yes,Other,SP38,UPI,Pending
+12/13/2025,ORD15249,CUST5062,Wholesaler,Pune,Clutch Plate,10,3648,36480,Delayed,9,No,,SP40,Credit,Overdue
+02/24/2025,ORD80691,CUST6329,Contractor,Kanpur,Belt,8,667,5336,Delayed,15,No,,SP20,Credit,Paid
+10/26/2025,ORD33946,CUST8340,Retailer,Pune,Clutch Plate,21,331,6951,Cancelled,4,No,,SP27,UPI,Paid
+03/13/2025,ORD17149,CUST8671,Retailer,Pune,Clutch Plate,17,769,13073,Delayed,3,Yes,Late Delivery,SP23,Bank Transfer,Overdue
+06/22/2025,ORD38710,CUST6236,Wholesaler,Indore,Hydraulic Pipe,15,3739,56085,Delivered,8,No,,SP30,UPI,Overdue
+09/15/2025,ORD78895,CUST9815,Retailer,Chennai,Bearing,11,1080,11880,Delivered,12,Yes,Other,SP50,Credit,Overdue
+12/08/2025,ORD11199,CUST5542,Wholesaler,Delhi,Hydraulic Pipe,10,3556,35560,Delivered,2,Yes,Late Delivery,SP26,Cash,Overdue
+08/16/2025,ORD58111,CUST9057,Wholesaler,Delhi,Hydraulic Pipe,4,3930,15720,Delivered,12,No,,SP36,UPI,Pending
+09/05/2025,ORD20724,CUST9549,Contractor,Jaipur,Hydraulic Pipe,12,905,10860,Cancelled,3,No,,SP20,UPI,Paid
+12/23/2025,ORD43916,CUST9988,Wholesaler,Jaipur,Filter,4,2235,8940,Delivered,2,No,,SP30,Cash,Paid
+05/05/2025,ORD30582,CUST6346,Wholesaler,Bangalore,Bolt,14,2584,36176,Delayed,4,Yes,Other,SP16,Credit,Pending
+07/12/2025,ORD96429,CUST7932,Wholesaler,Bangalore,Hydraulic Pipe,12,3661,43932,Delivered,13,Yes,Defective,SP17,Credit,Overdue
+02/21/2025,ORD70822,CUST8246,Contractor,Chennai,Hydraulic Pipe,16,1774,28384,In Transit,5,No,,SP2,Bank Transfer,Overdue
+03/04/2025,ORD23799,CUST4139,Retailer,Delhi,Gear,37,736,27232,Delayed,4,Yes,Wrong Item,SP6,Bank Transfer,Pending
+12/19/2025,ORD59670,CUST7088,Wholesaler,Pune,Seal Kit,15,2255,33825,In Transit,8,No,,SP39,Cash,Pending
+01/30/2025,ORD12827,CUST5026,Contractor,Indore,Hose,18,1154,20772,In Transit,12,Yes,Late Delivery,SP25,UPI,Pending
+01/15/2025,ORD53332,CUST4440,Contractor,Jaipur,Bearing,14,787,11018,In Transit,4,Yes,Defective,SP22,Bank Transfer,Paid
+11/23/2025,ORD18711,CUST2860,Wholesaler,Delhi,Bearing,3,2776,8328,Delivered,8,Yes,Wrong Item,SP48,UPI,Overdue
+10/26/2025,ORD36725,CUST1864,Retailer,Delhi,Clutch Plate,13,480,6240,Delivered,11,No,,SP17,Credit,Overdue
+08/06/2025,ORD67375,CUST5003,Contractor,Lucknow,Hose,21,1143,24003,In Transit,6,No,,SP8,Cash,Pending
+02/25/2025,ORD99839,CUST6122,Retailer,Indore,Hydraulic Pipe,14,723,10122,Delivered,9,No,,SP22,Bank Transfer,Paid
+08/13/2025,ORD51514,CUST9770,Wholesaler,Chennai,Belt,11,2260,24860,Delayed,1,Yes,Late Delivery,SP40,Bank Transfer,Paid
+04/04/2025,ORD35100,CUST3188,Contractor,Kanpur,Clutch Plate,21,1358,28518,In Transit,14,No,,SP33,Cash,Overdue
+04/16/2025,ORD97774,CUST6460,Retailer,Chennai,Seal Kit,38,330,12540,Delayed,1,No,,SP21,Cash,Pending
+12/07/2025,ORD76647,CUST2442,Wholesaler,Bangalore,Hose,8,2530,20240,Delayed,15,Yes,Late Delivery,SP12,Bank Transfer,Overdue
+12/26/2025,ORD72044,CUST9066,Wholesaler,Bangalore,Filter,7,2584,18088,Delayed,10,No,,SP17,Credit,Paid
+06/06/2025,ORD65985,CUST5625,Wholesaler,Delhi,Bolt,9,2017,18153,Cancelled,10,Yes,Other,SP20,UPI,Paid
+12/10/2025,ORD69962,CUST6966,Wholesaler,Lucknow,Hose,10,2947,29470,In Transit,13,No,,SP42,Bank Transfer,Overdue
+07/14/2025,ORD12712,CUST2649,Contractor,Chennai,Gear,4,1120,4480,Delivered,8,Yes,Late Delivery,SP17,Bank Transfer,Overdue
+04/12/2025,ORD89043,CUST8128,Wholesaler,Delhi,Gear,15,2889,43335,Delivered,10,Yes,Wrong Item,SP41,Bank Transfer,Pending
+01/16/2025,ORD67718,CUST3348,Wholesaler,Jaipur,Bearing,8,3368,26944,Delivered,12,No,,SP19,Credit,Paid
+12/18/2025,ORD61674,CUST1930,Retailer,Kanpur,Bearing,28,360,10080,In Transit,12,No,,SP16,Bank Transfer,Pending
+03/21/2025,ORD70283,CUST6857,Wholesaler,Chennai,Hose,9,2185,19665,Cancelled,10,No,,SP37,UPI,Overdue
+05/15/2025,ORD54056,CUST6018,Contractor,Lucknow,Clutch Plate,18,1638,29484,Delivered,3,No,,SP47,Credit,Overdue
+02/25/2025,ORD74620,CUST5716,Wholesaler,Chennai,Filter,14,2218,31052,In Transit,3,Yes,Late Delivery,SP2,Credit,Paid
+11/04/2025,ORD37350,CUST7457,Wholesaler,Chennai,Filter,9,2209,19881,Cancelled,7,No,,SP46,Cash,Overdue
+05/22/2025,ORD15299,CUST5557,Wholesaler,Jaipur,Clutch Plate,13,2750,35750,Delivered,2,Yes,,SP25,Credit,Overdue
+02/10/2025,ORD26091,CUST1260,Wholesaler,Lucknow,Bolt,5,3448,17240,In Transit,9,Yes,Defective,SP31,Bank Transfer,Overdue
+11/22/2025,ORD54369,CUST6841,Wholesaler,Chennai,Seal Kit,14,3940,55160,In Transit,8,No,,SP32,UPI,Pending
+04/04/2025,ORD37037,CUST4443,Retailer,Lucknow,Hydraulic Pipe,18,1070,19260,In Transit,14,No,,SP13,Credit,Overdue
+08/14/2025,ORD78161,CUST4538,Contractor,Jaipur,Bearing,6,1305,7830,Delivered,1,Yes,Wrong Item,SP25,Cash,Pending
+08/14/2025,ORD31644,CUST2109,Wholesaler,Indore,Hose,13,3283,42679,Delayed,12,No,,SP37,UPI,Pending
+04/21/2025,ORD75105,CUST2118,Retailer,Lucknow,Clutch Plate,35,554,19390,Delivered,1,No,,SP12,Cash,Overdue
+10/18/2025,ORD83325,CUST4187,Retailer,Pune,Seal Kit,34,527,17918,Delivered,11,No,,SP4,UPI,Overdue
+04/18/2025,ORD40531,CUST8652,Contractor,Bangalore,Hose,7,866,6062,Cancelled,4,No,,SP6,Bank Transfer,Overdue
+06/24/2025,ORD16772,CUST3619,Wholesaler,Bangalore,Clutch Plate,12,3308,39696,Delivered,9,Yes,Other,SP35,Cash,Paid
+11/08/2025,ORD17706,CUST8734,Wholesaler,Chennai,Bearing,3,3148,9444,Cancelled,2,Yes,Defective,SP34,Bank Transfer,Pending
+04/03/2025,ORD42153,CUST6297,Wholesaler,Jaipur,Bolt,5,2480,12400,In Transit,2,No,,SP40,UPI,Pending
+02/28/2025,ORD70325,CUST6910,Retailer,Bangalore,Bolt,17,471,8007,In Transit,1,Yes,Other,SP1,Bank Transfer,Paid
+08/27/2025,ORD54069,CUST1193,Contractor,Chennai,Hydraulic Pipe,7,1052,7364,Delivered,1,No,,SP33,UPI,Pending
+11/29/2025,ORD55816,CUST9448,Wholesaler,Bangalore,Clutch Plate,8,3398,27184,Delayed,1,No,,SP37,Cash,Pending
+06/21/2025,ORD15648,CUST5860,Wholesaler,Bangalore,Bearing,6,2800,16800,Cancelled,10,No,,SP44,UPI,Paid
+08/17/2025,ORD33328,CUST9219,Contractor,Jaipur,Clutch Plate,7,1706,11942,Delivered,5,Yes,Defective,SP20,Credit,Overdue
+10/11/2025,ORD45440,CUST6307,Contractor,Delhi,Hydraulic Pipe,16,899,14384,Delivered,8,No,,SP17,Credit,Pending
+11/06/2025,ORD36370,CUST5694,Contractor,Pune,Belt,16,1519,24304,Delayed,1,No,,SP36,UPI,Overdue
+09/19/2025,ORD57173,CUST9731,Contractor,Lucknow,Filter,12,754,9048,Delivered,1,No,,SP42,UPI,Pending
+11/25/2025,ORD29822,CUST8025,Wholesaler,Indore,Gear,11,2916,32076,In Transit,11,No,,SP35,Bank Transfer,Paid
+08/21/2025,ORD71958,CUST1858,Retailer,Pune,Bearing,22,888,19536,In Transit,15,Yes,Other,SP48,Bank Transfer,Pending
+12/13/2025,ORD97817,CUST9544,Retailer,Chennai,Hydraulic Pipe,20,749,14980,Delivered,5,No,,SP1,Bank Transfer,Paid
+09/05/2025,ORD92348,CUST4291,Wholesaler,Jaipur,Clutch Plate,4,3642,14568,Cancelled,6,No,,SP38,Credit,Pending
+12/23/2025,ORD87265,CUST3286,Retailer,Delhi,Hose,15,780,11700,In Transit,6,No,,SP8,Credit,Pending
+07/19/2025,ORD73408,CUST4024,Retailer,Pune,Bearing,20,304,6080,Delivered,9,No,,SP30,Bank Transfer,Overdue
+02/28/2025,ORD58157,CUST4835,Wholesaler,Chennai,Hydraulic Pipe,5,2697,13485,Cancelled,7,Yes,Defective,SP38,Cash,Pending
+09/09/2025,ORD80476,CUST4487,Contractor,Jaipur,Bolt,10,663,6630,In Transit,15,No,,SP5,Credit,Overdue
+07/27/2025,ORD54351,CUST4097,Retailer,Chennai,Seal Kit,25,744,18600,Delayed,10,No,,SP47,UPI,Paid
+09/13/2025,ORD15702,CUST7982,Contractor,Delhi,Bolt,19,1157,21983,Cancelled,2,No,,SP16,Credit,Pending
+01/17/2025,ORD16669,CUST5551,Wholesaler,Pune,Filter,7,3826,26782,Delayed,4,No,,SP36,UPI,Paid
+12/05/2025,ORD93483,CUST7251,Wholesaler,Kanpur,Seal Kit,14,2938,41132,Cancelled,3,Yes,Late Delivery,SP31,UPI,Pending
+01/04/2025,ORD52602,CUST5177,Retailer,Lucknow,Seal Kit,32,739,23648,Delivered,9,Yes,Late Delivery,SP49,UPI,Pending
+02/04/2025,ORD45920,CUST3790,Wholesaler,Bangalore,Seal Kit,8,3807,30456,In Transit,11,Yes,Late Delivery,SP7,UPI,Paid
+08/03/2025,ORD37163,CUST5230,Retailer,Chennai,Gear,15,439,6585,In Transit,12,Yes,,SP38,Credit,Paid
+06/10/2025,ORD83818,CUST1390,Contractor,Delhi,Filter,7,1033,7231,In Transit,11,Yes,Late Delivery,SP46,Bank Transfer,Overdue
+05/13/2025,ORD56020,CUST7879,Wholesaler,Bangalore,Filter,4,2744,10976,Delayed,2,No,,SP42,UPI,Pending
+01/04/2025,ORD48889,CUST6171,Retailer,Jaipur,Seal Kit,19,890,16910,Delivered,15,Yes,Other,SP44,Bank Transfer,Pending
+08/14/2025,ORD95577,CUST7564,Retailer,Bangalore,Filter,30,681,20430,Cancelled,12,No,,SP25,UPI,Pending
+09/04/2025,ORD61648,CUST1767,Wholesaler,Lucknow,Bearing,3,3024,9072,Delayed,14,Yes,,SP28,Bank Transfer,Pending
+06/14/2025,ORD34254,CUST2156,Contractor,Bangalore,Clutch Plate,5,1188,5940,Cancelled,9,Yes,,SP36,UPI,Paid
+08/28/2025,ORD57263,CUST5900,Contractor,Indore,Bearing,9,610,5490,Cancelled,2,No,,SP45,Cash,Pending
+11/07/2025,ORD32304,CUST9785,Retailer,Bangalore,Hose,38,742,28196,Delayed,1,Yes,Other,SP31,Credit,Pending
+08/01/2025,ORD66595,CUST4312,Retailer,Delhi,Hose,15,1119,16785,Delivered,5,Yes,Defective,SP13,Cash,Overdue
+12/23/2025,ORD34892,CUST4916,Retailer,Kanpur,Bolt,10,411,4110,Delivered,13,No,,SP43,Cash,Pending
+07/01/2025,ORD42976,CUST9220,Contractor,Lucknow,Clutch Plate,20,1620,32400,Delayed,6,Yes,Late Delivery,SP23,Credit,Overdue
+07/21/2025,ORD23676,CUST6629,Retailer,Pune,Hydraulic Pipe,17,721,12257,Cancelled,15,No,,SP23,UPI,Overdue
+09/25/2025,ORD37672,CUST6199,Retailer,Pune,Filter,39,504,19656,Cancelled,12,Yes,Wrong Item,SP22,Bank Transfer,Pending
+08/06/2025,ORD90953,CUST8078,Contractor,Kanpur,Hose,21,1777,37317,Delayed,12,No,,SP43,Bank Transfer,Paid
+08/26/2025,ORD95632,CUST9747,Wholesaler,Chennai,Clutch Plate,13,2792,36296,Delivered,12,Yes,,SP40,Cash,Overdue
+08/10/2025,ORD26896,CUST5321,Contractor,Jaipur,Hydraulic Pipe,24,1563,37512,Cancelled,12,Yes,,SP13,UPI,Overdue
+10/02/2025,ORD47218,CUST3250,Wholesaler,Jaipur,Seal Kit,8,3713,29704,Delivered,8,No,,SP13,UPI,Pending
+10/17/2025,ORD89456,CUST1796,Wholesaler,Pune,Bolt,5,3341,16705,Cancelled,14,Yes,,SP49,Cash,Overdue
+11/14/2025,ORD51000,CUST3084,Wholesaler,Delhi,Hose,11,3956,43516,Cancelled,3,Yes,Wrong Item,SP8,Bank Transfer,Overdue
+02/08/2025,ORD84990,CUST1679,Contractor,Indore,Clutch Plate,16,951,15216,Delayed,14,No,,SP27,Credit,Paid
+01/19/2025,ORD22301,CUST7401,Contractor,Lucknow,Belt,17,1044,17748,In Transit,10,Yes,Late Delivery,SP3,Credit,Pending
+04/07/2025,ORD27232,CUST7279,Retailer,Chennai,Clutch Plate,20,989,19780,Delivered,5,Yes,Wrong Item,SP4,UPI,Pending
+06/10/2025,ORD88027,CUST9635,Retailer,Indore,Gear,22,463,10186,Delivered,3,No,,SP34,Bank Transfer,Paid
+06/27/2025,ORD16457,CUST8993,Retailer,Indore,Clutch Plate,5,1078,5390,In Transit,12,Yes,Wrong Item,SP33,Cash,Overdue
+11/24/2025,ORD84056,CUST8628,Contractor,Delhi,Bearing,12,1152,13824,Delivered,5,Yes,Defective,SP2,Cash,Pending
+09/05/2025,ORD22608,CUST3849,Retailer,Kanpur,Clutch Plate,20,432,8640,Cancelled,8,Yes,Other,SP28,Bank Transfer,Pending
+05/12/2025,ORD67781,CUST7518,Wholesaler,Pune,Filter,5,2908,14540,Delayed,8,Yes,Late Delivery,SP21,Bank Transfer,Overdue
+02/24/2025,ORD47761,CUST8670,Wholesaler,Pune,Bearing,9,2832,25488,Cancelled,2,No,,SP44,Credit,Overdue
+04/22/2025,ORD85641,CUST3089,Contractor,Indore,Bearing,18,704,12672,In Transit,2,No,,SP4,Cash,Paid
+05/11/2025,ORD39174,CUST5088,Retailer,Delhi,Belt,15,783,11745,Delayed,9,Yes,Late Delivery,SP29,UPI,Paid
+04/21/2025,ORD84051,CUST2144,Wholesaler,Chennai,Bolt,6,2921,17526,Delivered,12,Yes,Wrong Item,SP29,Bank Transfer,Overdue
+05/05/2025,ORD84364,CUST6941,Wholesaler,Lucknow,Filter,13,3884,50492,Delivered,5,Yes,Defective,SP48,Cash,Pending
+12/11/2025,ORD34506,CUST3904,Contractor,Delhi,Belt,24,1266,30384,Delivered,1,Yes,Late Delivery,SP17,Credit,Pending
+05/09/2025,ORD38257,CUST7427,Wholesaler,Indore,Hydraulic Pipe,7,2430,17010,In Transit,12,No,,SP38,Cash,Pending
+03/17/2025,ORD30487,CUST1122,Retailer,Delhi,Filter,14,469,6566,Cancelled,7,Yes,Late Delivery,SP11,UPI,Overdue
+01/25/2025,ORD92208,CUST9311,Contractor,Bangalore,Seal Kit,14,1587,22218,Delivered,1,Yes,Wrong Item,SP35,Bank Transfer,Paid
+01/21/2025,ORD11869,CUST1714,Wholesaler,Delhi,Bolt,13,2866,37258,In Transit,11,Yes,Late Delivery,SP33,UPI,Overdue
+09/01/2025,ORD68450,CUST6418,Wholesaler,Indore,Belt,8,3129,25032,Cancelled,2,No,,SP11,Bank Transfer,Pending
+12/01/2025,ORD13645,CUST4953,Retailer,Indore,Hydraulic Pipe,31,953,29543,In Transit,4,Yes,Late Delivery,SP25,Bank Transfer,Overdue
+12/10/2025,ORD64147,CUST9656,Contractor,Indore,Gear,14,1207,16898,Cancelled,12,Yes,Late Delivery,SP8,UPI,Pending
+09/11/2025,ORD36740,CUST6137,Retailer,Pune,Seal Kit,28,410,11480,Cancelled,7,No,,SP23,Bank Transfer,Overdue
+07/29/2025,ORD52887,CUST7747,Contractor,Delhi,Bolt,24,1068,25632,In Transit,8,No,,SP10,Credit,Overdue
+07/22/2025,ORD45657,CUST9451,Wholesaler,Indore,Bearing,4,2017,8068,In Transit,3,Yes,Late Delivery,SP6,Bank Transfer,Pending
+06/30/2025,ORD72908,CUST7033,Retailer,Kanpur,Filter,13,535,6955,Cancelled,7,No,,SP3,Bank Transfer,Paid
+05/26/2025,ORD28864,CUST8039,Retailer,Indore,Hose,8,489,3912,Cancelled,1,Yes,Wrong Item,SP32,Credit,Paid
+10/30/2025,ORD83343,CUST3338,Contractor,Pune,Bolt,23,1010,23230,Delayed,11,Yes,Late Delivery,SP43,Credit,Overdue
+03/20/2025,ORD31783,CUST7050,Wholesaler,Delhi,Gear,14,3379,47306,Delayed,10,No,,SP9,Bank Transfer,Paid
+08/24/2025,ORD66690,CUST6380,Contractor,Kanpur,Bolt,21,1558,32718,In Transit,11,No,,SP49,UPI,Pending
+08/23/2025,ORD91749,CUST1393,Retailer,Delhi,Filter,37,459,16983,Delayed,5,No,,SP28,UPI,Pending
+11/08/2025,ORD50449,CUST4636,Wholesaler,Jaipur,Bolt,13,3981,51753,Delayed,4,No,,SP33,Credit,Overdue
+07/02/2025,ORD12149,CUST9673,Wholesaler,Lucknow,Clutch Plate,12,2370,28440,Delayed,13,No,,SP11,UPI,Paid
+07/13/2025,ORD59849,CUST3397,Contractor,Kanpur,Bearing,14,1517,21238,In Transit,8,Yes,Late Delivery,SP46,UPI,Overdue
+11/07/2025,ORD31711,CUST8759,Wholesaler,Delhi,Hydraulic Pipe,10,2362,23620,In Transit,13,Yes,Late Delivery,SP41,Bank Transfer,Pending
+08/02/2025,ORD62134,CUST2726,Wholesaler,Delhi,Clutch Plate,4,3919,15676,Delayed,10,No,,SP6,Cash,Pending
+09/20/2025,ORD61885,CUST3765,Wholesaler,Jaipur,Seal Kit,14,3068,42952,Cancelled,10,Yes,Late Delivery,SP17,Bank Transfer,Paid
+05/06/2025,ORD99152,CUST6901,Contractor,Pune,Seal Kit,17,1263,21471,Cancelled,13,Yes,Wrong Item,SP43,Bank Transfer,Pending
